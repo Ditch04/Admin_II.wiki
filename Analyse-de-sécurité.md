@@ -19,3 +19,7 @@
 | Vulnérabilités du logiciel | Exploitation de vulnérabilités connues | Faible à élevée | Faible à élevé | Mises à jour régulières du logiciel du serveur DNS |
 | Tunneling DNS | Contournement de pare-feu | Moyen | Elevé | Renforcer le contrôle et la surveillance du trafic DNS |
 
+## 3. Sécurité mise en place 
+
+
+
