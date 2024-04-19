@@ -40,7 +40,13 @@ Mise à jour régulière des logiciels et des bibliothèques.
 ### Attaque par injection
 Le contrôle dans les validations des entrées avant tout.
 
-## 5. Risques résiduels et Organisation des réactions en cas d’incident
+## 5. Risques résiduels et Organisation des réactions en cas d’incident (détection/réaction/récupération)
+## DOS (Denial of Service)
+### Détection
+Une attaque Dos peut être détecter lors d'un arrêt net des services.
+### réaction
+### récupération
+
 
 
 ## 6. Amélioration continue
