@@ -25,6 +25,13 @@ Le filtre anti-spam est mis en place sur le serveur mail et permettra d’inspec
 ## Chiffrement des emails
 Pour chiffrer les mails, il y a le chiffre chiffrement TLS permet de chiffrer les mails SMTP,  POP,  IMAP entre la couche transport et application pendant la communication entre deux serveurs. TLS utilise la cryptographie asymétrique donc chaque serveur qui communique aura besoin d’un certificat TLS pour garantir l’authenticité des clés publiques utilisées lors de chaque échange.
 
+## Légitimer son domaine
+Pour légitimer son domaine et qu’il soit dans la White-liste des anti-spam cités plus haut il faut prouver aux autres serveurs mails que notre domaine est digne de confiance. Il faut donc mettre en place des bonnes pratiques, comme.
+-Signer les mails avec DKIM (ce qui permet à un externe de vérifier que l’e-mail est bien valide).
+-Annoncer sa politique de gestion anti-spam avec DMARC.
+-Publier les IP autorisés pour notre domaine avec SPF (permettre aux autres domaines de vérifier qu’une adresse mail vient bien de notre domaine.)
+Après cette mise en place, notre serveur peut passer les tests DNSWL et DNSBL et logiciels anti-spam. Ce qui donnera une légitimité à notre domaine donc il ne sera pas Blacklist et donc il sera disponible.
+
 # Prévoir les risques résiduels et organiser la réaction en cas d’incident. 
 
 # Evaluer et maintenir les contre-mesures
