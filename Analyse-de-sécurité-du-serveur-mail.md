@@ -7,6 +7,10 @@ Le serveur mail est hébergé sur un VPS. Le serveur mail est exécuté dans un 
 ## Menace de confidentialité
 Les données des utilisateurs et les messages échangés entre les utilisateurs doivent rester confidentiels donc il ne doit pas y avoir une faille de sécurité au niveau du serveur mail et aussi au niveau des envois des messages. Les communications entre les utilisateurs doivent être chiffrées correctement.
 
+## Les SPAMS
+Les spams sont des emails envoyés en grande quantité à des utilisateurs qui ne l’ont pas demandé et souvent pour faire de la publicité. Le but des spams est donc d’inonder les boîtes mail des utilisateurs. Donc les spam doivent pouvoir être repérés et traités pour ne pas inonder les boîtes des utilisateurs (envoyés dans les indésirables).
+
+
 # Evaluer les risques.
  
 N° | Menace | Probabilité | Impacte | Estimation du risque | Contre-Mesure 
