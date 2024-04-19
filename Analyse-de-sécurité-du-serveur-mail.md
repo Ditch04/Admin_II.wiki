@@ -22,6 +22,9 @@ N° | Menace | Probabilité | Impacte | Estimation du risque | Contre-Mesure
 
 Le filtre anti-spam est mis en place sur le serveur mail et permettra d’inspecter les mails pour classer les mails autorisés des mails indésirables. Le filtre va trier les mails grâce à plusieurs choses. La White liste est une liste des adresses mails source considérées comme légitimes. La Blacklist est l’inverse de la white-liste elle liste toutes les adresses ou serveurs déjà identifiés dans l’envoi de spams. Il peut aussi analyser le contenu du mail pour repérer les éventuels mots et patterns de mots utilisés le plus souvent dans les spams. La mise en place d’un anti-spam protège des spams, mais aussi offre une légitimité supplémentaire au Service mail donc il participe aussi à la disponibilité du service mail
 
+## Chiffrement des emails
+Pour chiffrer les mails, il y a le chiffre chiffrement TLS permet de chiffrer les mails SMTP,  POP,  IMAP entre la couche transport et application pendant la communication entre deux serveurs. TLS utilise la cryptographie asymétrique donc chaque serveur qui communique aura besoin d’un certificat TLS pour garantir l’authenticité des clés publiques utilisées lors de chaque échange.
+
 # Prévoir les risques résiduels et organiser la réaction en cas d’incident. 
 
 # Evaluer et maintenir les contre-mesures
