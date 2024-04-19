@@ -21,12 +21,26 @@ L'attaque par injection est une menace très courante et des plus dangereuses po
 1| DOS (Denial Of Service)| Moyenne| Fort | Elevé | Serveur de backup 
 2| Mauvais contrôle d'accès | Moyenne | Fort | Elevé | Isolation des services
 3| Faille cryptographique | Haute | Moyen | Elevé | Mises à jour régulière
-4| Attaque par injection | Faible| Fort| Moyen | Chiffrement des échanges mail et accessiblilité de la boite mail. 
+4| Attaque par injection | Faible| Fort| Moyen | Sécurisation des champs d'entrée
 
 
 
 
 ## 4. Contre-mesures pour contrer les risques
+### DOS (Denial Of Service)
+L'installation et la configuration d'un pare-feu laissant passer le trafic des ports nécessaire.
+
+### Mauvais contrôle d'accès
+Implémentation d'une authentification robuste
+
+### Faille cryptographique
+Mise à jour régulière des logiciels et des bibliothèques.
+
+
+### Attaque par injection
+Le contrôle dans les validations des entrées avant tout.
+
 ## 5. Risques résiduels et Organisation des réactions en cas d’incident
+
+
 ## 6. Amélioration continue
-## 7. Tableau des Menaces et leurs Contre-mesures
