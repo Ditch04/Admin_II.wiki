@@ -1,5 +1,7 @@
 # Identifier le bien à protéger. 
 
+Le serveur mail est hébergé sur un VPS. Le serveur mail est exécuté dans un conteneur docker lancé sur ce VPS. L’image utilisée pour le serveur mail est « docker-mail-server » qui est une messagerie simple et complète et déjà prête d’utilisation. Ce serveur n’utilise que des fichiers de configuration, donc pas de base de données.
+
 # Lister les vulnérabilités et menaces pesant sur ce biens. 
 
 # Evaluer les risques.
