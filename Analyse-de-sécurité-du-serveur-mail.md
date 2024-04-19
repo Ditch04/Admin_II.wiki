@@ -46,6 +46,11 @@ Après cette mise en place, notre serveur peut passer les tests DNSWL et DNSBL e
 
 # Prévoir les risques résiduels et organiser la réaction en cas d’incident. 
 
+* Pour améliorer la confidentialité des mails échangé entre les différents utilisateurs du service mail, il faut s'assurer aussi que chaque compte utilisateur ait accès à leurs boîtes mail de manière sécurisée et qu'aucune autre personne non autorisée n'ait accès à ces boîtes mail qui ne leur appartient pas.
+
+* En cas de désastre ou d'attaque sur le serveur mail non anticiper il faut pouvoir relancer les services le plus vite possible et le plus à jour possible c'est pour ça qu'il faut faire le plus souvent des backup de toutes les informations enregistrées dans ce serveur mail (les comptes des différents utilisateurs, les e-mails envoyés et reçus etc).
+
+
 # Evaluer et maintenir les contre-mesures
 
 # Sources
