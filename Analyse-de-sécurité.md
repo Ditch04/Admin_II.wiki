@@ -27,5 +27,17 @@ L'ajout d'un DNSSEC permet de crypter le message afin de le rendre non déchiffr
 
 Les différentes étapes de la mise en place d'un DNSSEC sont les suivantes : 
 
-1. Génération des deux paires de clés cryptographiques : une paire de clés de signature de zone (KSK) et une paire de clés de signature de données (ZSK). La KSK va permettre de signer la ZSK 
+1. Génération des deux paires de clés cryptographiques : une paire de clés de signature de zone (KSK) et une paire de clés de signature de données (ZSK). La KSK va permettre de signer la ZSK. Ces clés servent à signer les DNS Records. 
+
+2. Configuration du DNS afin qu'il prenne en charge DNSSEC. La directive "dnssec-validation yes;" indique que la validation DNSSEC est activée.
+
+3. Signature de la zone DNS : chaque Record de la zone doit être signé avec la clé ZSK. 
+
+4. Publications des clés DNSSEC : les KSK et ZSK doivent être publiées dans la zone DNS en ajoutant des Records DNSKEY correspondants à la zone. 
+
+5. Ajout des Records RRSIG : les RRSIG sont ajoutés à la zone pour signer numériquement les enregistrements DNS. Ces Records sont générés en utilisant la ZSK et sont inclus dans la zone DNS. 
+
+6. Vérification de la configuration DNSSEC : la configuration DNSSEC peut être vérifiée à l'aide d'outils qui s'assurent que la zone est correctement signée ainsi que les Records DNSSEC soient bien enregistrés. 
+
+
 
