@@ -13,6 +13,8 @@ Les spams sont des emails envoyés en grande quantité à des utilisateurs qui n
 ## L'intégrité des données.
 Il faut s'assurer que le message du mail en lui-même n'a pas été modifié pendant la transmission. Soit par une simple erreur ou par usurpation d'identité (exemple envoyer un mail depuis une autre adresse mail en usurpant une autre adresse, on appelle ça le spoofing).
 
+## La disponibilité.
+Le serveur doit être accessible et fonctionnel, donc il ne doit pas être blacklisté et ne doit pas être down ou mit down par des attaques par déni de service, par exemple. Histoire d'être toujours disponible pour ses utilisateurs.
 
 # Evaluer les risques.
  
