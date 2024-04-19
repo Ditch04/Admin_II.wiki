@@ -16,12 +16,13 @@ L'attaque par injection est une menace très courante et des plus dangereuses po
 
 
 ## 3. Evaluation des risques
-| # | Menace | Probabilité | Impact| Estimation du risque | Contre-mesures |
-| --- | --- | --- | --- | --- |
-| 1 | Moyenne | Élevée | Élevé (interruption complète du service DNS) | Utilisation de pare-feu et de logiciels de détection d'intrusion |
-| 2 | Hameçonnage, redirection vers des sites malveillants | Moyenne à élevée | Moyen à élevé (divulgation d'informations d'identification, compromission de la zone DNS) | Utilisation de pare-feu et de logiciels de détection d'intrusion, utilisation de techniques d'authentification et d'autorisation |
-| 3 | se procurer l'accès au traffic grace à un tiers | Moyenne à élevée | Moyen à élevé (accès au service DNS) | Sensibiliser le personnel au caractère confidentiel et sécurisé du traffic DNS |
-| 4 | Spoofing d'adresses IP, utilisation de requêtes malveillantes, cache poisoning | Moyenne | Moyen (réponses DNS incorrectes, divulgation d'informations sur le serveur DNS) | Utilisation de signatures **DNSSEC** |
+# | Menace | Probabilité | Impacte | Estimation du risque | Contre-Mesure 
+-- | ------ | ----------- | ------- | -------------------- | ------------
+1| Spam | Elevé | Fort | Elevé | Filtre anti-spam pour les mail 
+2| Disponibilité du service mail | Moyen | Fort | Elevé | légitimé son domaine et empecher les attaque de déni de service qui peuvent mettre down le service mail.
+3| Intégrité des données | Moyen | Fort | Elevé | Chiffrement des échanges mail
+4| Confidentialité | Moyen | Moyen | Moyen | Chiffrement des échanges mail et accessiblilité de la boite mail. 
+
 
 
 ## 4. Contre-mesures pour contrer les risques
