@@ -1,5 +1,3 @@
-# Analyse de sécurité du DNS public
-
 ## 1. Que faut-il protéger ?
 
 * Fichiers de configuration du DNS
