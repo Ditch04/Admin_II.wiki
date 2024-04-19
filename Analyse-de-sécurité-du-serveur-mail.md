@@ -4,6 +4,9 @@ Le serveur mail est hébergé sur un VPS. Le serveur mail est exécuté dans un 
 
 # Lister les vulnérabilités et menaces pesant sur ce biens. 
 
+## Menace de confidentialité
+Les données des utilisateurs et les messages échangés entre les utilisateurs doivent rester confidentiels donc il ne doit pas y avoir une faille de sécurité au niveau du serveur mail et aussi au niveau des envois des messages. Les communications entre les utilisateurs doivent être chiffrées correctement.
+
 # Evaluer les risques.
  
 N° | Menace | Probabilité | Impacte | Estimation du risque | Contre-Mesure 
