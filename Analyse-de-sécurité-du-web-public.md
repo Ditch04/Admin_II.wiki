@@ -18,10 +18,10 @@ L'attaque par injection est une menace très courante et des plus dangereuses po
 ## 3. Evaluation des risques
 | # | Menace | Probabilité | Impacte | Estimation du risque | Contre-Mesure 
 --| ------ | ----------- | ------- | -------------------- | ------------
-1| Spam | Elevé | Fort | Elevé | Filtre anti-spam pour les mail 
-2| Disponibilité du service mail | Moyen | Fort | Elevé | légitimé son domaine et empecher les attaque de déni de service qui peuvent mettre down le service mail.
-3| Intégrité des données | Moyen | Fort | Elevé | Chiffrement des échanges mail
-4| Confidentialité | Moyen | Moyen | Moyen | Chiffrement des échanges mail et accessiblilité de la boite mail. 
+1| DOS (Denial Of Service)| Moyenne| Fort | Elevé | Serveur de backup 
+2| Mauvais contrôle d'accès | Moyenne | Fort | Elevé | Isolation des services
+3| Faille cryptographique | Haute | Moyen | Elevé | Mises à jour régulière
+4| Attaque par injection | Faible| Fort| Moyen | Chiffrement des échanges mail et accessiblilité de la boite mail. 
 
 
 
