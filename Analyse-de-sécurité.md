@@ -21,5 +21,11 @@
 
 ## 3. Sécurité mise en place 
 
+### Mise en place du DNSSEC
 
+L'ajout d'un DNSSEC permet de crypter le message afin de le rendre non déchiffrable et donc non altérable. 
+
+Les différentes étapes de la mise en place d'un DNSSEC sont les suivantes : 
+
+1. Génération des deux paires de clés cryptographiques : une paire de clés de signature de zone (KSK) et une paire de clés de signature de données (ZSK). La KSK va permettre de signer la ZSK 
 
