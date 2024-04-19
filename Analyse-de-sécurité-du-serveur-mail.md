@@ -10,6 +10,9 @@ Les données des utilisateurs et les messages échangés entre les utilisateurs 
 ## Les SPAMS
 Les spams sont des emails envoyés en grande quantité à des utilisateurs qui ne l’ont pas demandé et souvent pour faire de la publicité. Le but des spams est donc d’inonder les boîtes mail des utilisateurs. Donc les spam doivent pouvoir être repérés et traités pour ne pas inonder les boîtes des utilisateurs (envoyés dans les indésirables).
 
+## L'intégrité des données.
+Il faut s'assurer que le message du mail en lui-même n'a pas été modifié pendant la transmission. Soit par une simple erreur ou par usurpation d'identité (exemple envoyer un mail depuis une autre adresse mail en usurpant une autre adresse, on appelle ça le spoofing).
+
 
 # Evaluer les risques.
  
