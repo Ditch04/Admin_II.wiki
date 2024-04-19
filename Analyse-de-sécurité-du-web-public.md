@@ -18,7 +18,7 @@ L'attaque par injection est une menace très courante et des plus dangereuses po
 ## 3. Evaluation des risques
 | # | Menace | Probabilité | Impacte | Estimation du risque | Contre-Mesure 
 --| ------ | ----------- | ------- | -------------------- | ------------
-1| DOS (Denial Of Service)| Moyenne| Fort | Elevé | Serveur de backup 
+1| DOS (Denial Of Service)| Moyenne| Fort | Elevé | Serveur de backup  
 2| Mauvais contrôle d'accès | Moyenne | Fort | Elevé | Isolation des services
 3| Faille cryptographique | Haute | Moyen | Elevé | Mises à jour régulière
 4| Attaque par injection | Faible| Fort| Moyen | Sécurisation des champs d'entrée
@@ -44,9 +44,11 @@ Le contrôle dans les validations des entrées avant tout.
 ## DOS (Denial of Service)
 ### Détection
 Une attaque Dos peut être détecter lors d'un arrêt net des services.
+
 ### réaction
+Une attaque de type DoS peut se traduire par la récupération des données du serveur hôte ou celles du fournisseur. Si nécessaire, contactez le fournisseur.
+
 ### récupération
-
-
+Si des sauvegardes régulières ont bien été effectuées sur un serveur de backup avant l'attaque, la restauration des données à partir de ces sauvegardes est sûrement la solution la plus efficace pour récupérer les données perdues ou corrompues.
 
 ## 6. Amélioration continue
