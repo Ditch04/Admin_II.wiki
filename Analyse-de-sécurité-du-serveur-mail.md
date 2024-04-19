@@ -47,3 +47,9 @@ Après cette mise en place, notre serveur peut passer les tests DNSWL et DNSBL e
 # Prévoir les risques résiduels et organiser la réaction en cas d’incident. 
 
 # Evaluer et maintenir les contre-mesures
+
+# Sources
+* https://www.fortinet.com/fr/resources/cyberglossary/email-security
+* https://www.checkpoint.com/fr/cyber-hub/threat-prevention/what-is-email-security/top-5-email-security-threats/
+* https://www.economie.gouv.fr/entreprises/comment-lutter-contre-spams
+* https://epheclln.github.io/admin-II/th%C3%A9orie/7.%20Gestion%20et%20s%C3%A9curisation%20d'un%20service%20mail.html
