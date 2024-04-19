@@ -6,6 +6,14 @@ Le serveur web héberge plusieurs sites web et une base de donnée. Le serveur w
 
 ## 2. Vulnérabilités et menaces pesant sur ces biens
 ### 1. DOS (Denial Of Service)
+Le DOS sur un serveur web implique d'inonder un serveur avec un grand nombre de requêtes, le mettant hors service pour les utilisateurs légitimes. Ces attaques paralysent le serveur, provoquant ainsi une interruption du service.
+### Mauvais contrôles d'accès
+Un mauvais contrôles d'accès peut permettre à des utilisateurs non autorisés d'exploiter des informations auxquelles ils ne devraient pas avoir accès, accéder à des données confidentielles ou perturber le fonctionnement régulier du serveur.
+### Faille cryptographique
+Une failles cryptographique sur un serveur Web constitue à une faille de sécurité qui met en péril à la fois la confidentialité et l'intégrité des données transmises entre le serveur et les clients.
+### Attaque par injection
+L'attaque par injection est une menace très courante et des plus dangereuses pour les serveurs Web. Elle se produit lorsque les applications web ne vérifient pas correctement les données que les utilisateurs fournissent, ce qui permet aux pirates d'exécuter des requêtes malveillantes sur la base de données du serveur.
+
 
 ## 3. Evaluation des risques
 ## 4. Contre-mesures pour contrer les risques
