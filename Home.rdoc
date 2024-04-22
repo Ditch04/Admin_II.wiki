@@ -1,0 +1,65 @@
+Welcome to the Admin_II wiki!
+
+= Configuration Mail
+
+== compose.yamal
+voila la configuration du fichier compose du serveur mail
+    services:
+      mailserver:
+        image: ghcr.io/docker-mailserver/docker-mailserver:latest
+        container_name: mailserver
+        # Provide the FQDN of your mail server here (Your DNS MX record should point to this value)
+        hostname: mail.l1-8.ephec-ti.be
+        env_file: mailserver.env
+        # More information about the mail-server ports:
+        # https://docker-mailserver.github.io/docker-mailserver/latest/config/security/understanding-the-ports/
+        # To avoid conflicts with yaml base-60 float, DO NOT remove the quotation marks.
+        ports:
+          - "25:25"    # SMTP  (explicit TLS => STARTTLS, Authentication is DISABLED => use port 465/587 instead)
+          - "143:143"  # IMAP4 (explicit TLS => STARTTLS)
+          - "465:465"  # ESMTP (implicit TLS)
+          - "587:587"  # ESMTP (explicit TLS => STARTTLS)
+          - "993:993"  # IMAP4 (implicit TLS)
+        volumes:
+          - ./docker-data/dms/mail-data/:/var/mail/
+          - ./docker-data/dms/mail-state/:/var/mail-state/
+          - ./docker-data/dms/mail-logs/:/var/log/mail/
+          - ./docker-data/dms/config/:/tmp/docker-mailserver/
+          - /etc/localtime:/etc/localtime:ro
+          - /etc/letsencrypt/:/etc/letsencrypt/
+        stop_grace_period: 1m
+        # Uncomment if using `ENABLE_FAIL2BAN=1`:
+        # cap_add:
+        #  - NET_ADMIN
+        healthcheck:
+          test: "ss --listening --tcp | grep -P 'LISTEN.+:smtp' || exit 1"
+          timeout: 3s
+          retries: 0
+
+== Configuration DNS
+
+Les lignes suivante on du être ajouté au fichier zone du DNS pour que le serveur mail fonctionne correctement et soit sécurisé.
+
+
+    @       IN      NS      ns.l1-8.ephec-ti.be.
+    @       IN      MX      10      mail.l1-8.ephec-ti.be.
+
+    ns	IN      A       54.37.14.135
+    www     IN      A       54.37.14.135
+    mail    IN      A	54.37.14.135
+
+    l1-8.ephec-ti.be.	IN	TXT	"v=spf1 mx -all"
+
+    mail._domainkey	IN	TXT	( "v=DKIM1; h=sha256; k=rsa; "
+ 
+ 
+ 
+ "p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0ekuDiOG7wWzzOYuLY+bOu9N8IBlxqSMQyU4S+DdqihImqSju/RPaRlDAvrqMTWJoXlRoUFg5CPiIYmZn4ddjV5PSr/m/OUvC3c4XF+bCOKUlZHSeXANocummLe4J6QLE95ie+gLs0/hEazWIX/AqItQ4b7wwAyzWZAiu0+zN7S5XH81FOUHGLWAUC043TpvXOwybQXHtmo4M9"
+	  
+ 
+ 
+ 
+ "U7CG8FLrTCNsHe23MzG5K2YRx5g8NtwLMaIbNbRmMo1s4ObRJxHnPo+DNUgH40k/t8IxLsPcfOgy2WRuVjdLgy115wfS0F2eCNDKssW8A7NvNeVI4/vcKZkIoHa2rNWWao3RB4OQIDAQAB" )
+
+    _dmarc	IN	TXT	"v=DMARC1; p=quarantine; rua=mailto:joe@l1-8.ephec-ti.be; ruf=mailto:joe@l1-8.ephec-ti.be; sp=quarantine; ri=86400"
+
