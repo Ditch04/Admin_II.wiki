@@ -23,6 +23,16 @@
 
 
 ## 3. Sécurité mise en place
+
+* Mise à jour du système d'exploitation
+* Modification du port d'écoute SSH par défaut 
+* Création d'un utilisateur avec des droits restreints 
+* Désactivation de l'accès SSH pour l'utilisateur root 
+* Configuration du pare-feu
+* Installation et configuration de Fail2ban
+* Authentification SSH par clé 
+
+
 # DNS
 ## 1. Que faut-il protéger ?
 
