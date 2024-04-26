@@ -104,10 +104,10 @@ Le serveur doit être accessible et fonctionnel, donc il ne doit pas être black
  
 N° | Menace | Probabilité | Impacte | Estimation du risque | Contre-Mesure 
 --| ------ | ----------- | ------- | -------------------- | ------------
-1| Spam | Elevé | Fort | Elevé | Filtre anti-spam pour les mail 
-2| Disponibilité du service mail | Moyen | Fort | Elevé | légitimé son domaine et empecher les attaque de déni de service qui peuvent mettre down le service mail.
-3| Intégrité des données | Moyen | Fort | Elevé | Chiffrement des échanges mail
-4| Confidentialité | Moyen | Moyen | Moyen | Chiffrement des échanges mail et accessiblilité de la boite mail. 
+1| Confidentialité | Elevé | Fort | Elevé | Chiffrement des échanges mail et accessiblilité de la boite mail.
+2| Spam | Elevé | Fort | Elevé | Filtre anti-spam pour les mail 
+3| Disponibilité du service mail | Moyen | Fort | Elevé | légitimé son domaine et empecher les attaque de déni de service qui peuvent mettre down le service mail.
+4| Intégrité des données | Moyen | Fort | Elevé | Chiffrement des échanges mail
 
 
 
