@@ -49,7 +49,7 @@ Le mode récursif du SOA contrôle si le serveur DNS autorise les requêtes prov
 
 En désactivant le mode récursif, on réduit la surface d'attaque du DNS. 
 
-#MAIL
+# MAIL
 
-#WEB 
+# WEB 
 
