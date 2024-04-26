@@ -107,5 +107,14 @@ Après cette mise en place, notre serveur peut passer les tests DNSWL et DNSBL e
 ## 6. Evaluer et maintenir les contre-mesures
 
 Pour maintenir les contre-mesures à jour, il faut les mettre à jour le plus souvent possible, mais aussi se tenir au courant des nouvelles technologies mises en place pour sécuriser le service mail, et donc aussi des nouveaux moyens mis en œuvre par les pirates informatiques pour pirater et attaquer directement les serveurs mail.
+
+## Sources
+* https://www.fortinet.com/fr/resources/cyberglossary/email-security
+* https://www.checkpoint.com/fr/cyber-hub/threat-prevention/what-is-email-security/top-5-email-security-threats/
+* https://www.economie.gouv.fr/entreprises/comment-lutter-contre-spams
+* https://epheclln.github.io/admin-II/th%C3%A9orie/7.%20Gestion%20et%20s%C3%A9curisation%20d'un%20service%20mail.html
+
+
 # WEB 
+
 
