@@ -51,11 +51,11 @@ En désactivant le mode récursif, on réduit la surface d'attaque du DNS.
 
 # MAIL
 
-## Identifier le bien à protéger. 
+## 1. Identifier le bien à protéger. 
 
 Le serveur mail est hébergé sur un VPS. Le serveur mail est exécuté dans un conteneur docker lancé sur ce VPS. L’image utilisée pour le serveur mail est « docker-mail-server » qui est une messagerie simple et complète et déjà prête d’utilisation. Ce serveur n’utilise que des fichiers de configuration, donc pas de base de données.
 
-## Lister les vulnérabilités et menaces pesant sur ce biens. 
+## 2. Lister les vulnérabilités et menaces pesant sur ce biens. 
 
 ### Menace de confidentialité
 Les données des utilisateurs et les messages échangés entre les utilisateurs doivent rester confidentiels donc il ne doit pas y avoir une faille de sécurité au niveau du serveur mail et aussi au niveau des envois des messages. Les communications entre les utilisateurs doivent être chiffrées correctement.
@@ -69,7 +69,7 @@ Il faut s'assurer que le message du mail en lui-même n'a pas été modifié pen
 ### La disponibilité.
 Le serveur doit être accessible et fonctionnel, donc il ne doit pas être blacklisté et ne doit pas être down ou mit down par des attaques par déni de service, par exemple. Histoire d'être toujours disponible pour ses utilisateurs.
 
-## Evaluer les risques.
+## 3. Evaluer les risques.
  
 N° | Menace | Probabilité | Impacte | Estimation du risque | Contre-Mesure 
 --| ------ | ----------- | ------- | -------------------- | ------------
@@ -81,7 +81,7 @@ N° | Menace | Probabilité | Impacte | Estimation du risque | Contre-Mesure
 
 
 
-## Choisir et mettre en oeuvre des contre-mesures pour contrer les risques. 
+## 4. Choisir et mettre en oeuvre des contre-mesures pour contrer les risques. 
 
 ### Filtre anti-spam
 
@@ -97,14 +97,14 @@ Pour légitimer son domaine et qu’il soit dans la White-liste des anti-spam ci
 -Publier les IP autorisés pour notre domaine avec SPF (permettre aux autres domaines de vérifier qu’une adresse mail vient bien de notre domaine.)
 Après cette mise en place, notre serveur peut passer les tests DNSWL et DNSBL et logiciels anti-spam. Ce qui donnera une légitimité à notre domaine donc il ne sera pas Blacklist et donc il sera disponible.
 
-## Prévoir les risques résiduels et organiser la réaction en cas d’incident. 
+## 5. Prévoir les risques résiduels et organiser la réaction en cas d’incident. 
 
 * Pour améliorer la confidentialité des mails échangé entre les différents utilisateurs du service mail, il faut s'assurer aussi que chaque compte utilisateur ait accès à leurs boîtes mail de manière sécurisée et qu'aucune autre personne non autorisée n'ait accès à ces boîtes mail qui ne leur appartient pas.
 
 * En cas de désastre ou d'attaque sur le serveur mail non anticiper il faut pouvoir relancer les services le plus vite possible et le plus à jour possible c'est pour ça qu'il faut faire le plus souvent des backup de toutes les informations enregistrées dans ce serveur mail (les comptes des différents utilisateurs, les e-mails envoyés et reçus etc).
 
 
-## Evaluer et maintenir les contre-mesures
+## 6. Evaluer et maintenir les contre-mesures
 
 Pour maintenir les contre-mesures à jour, il faut les mettre à jour le plus souvent possible, mais aussi se tenir au courant des nouvelles technologies mises en place pour sécuriser le service mail, et donc aussi des nouveaux moyens mis en œuvre par les pirates informatiques pour pirater et attaquer directement les serveurs mail.
 # WEB 
