@@ -1,6 +1,16 @@
 # VPS
 ## 1. Que faut-il protéger ? 
+
+* Sécurité physique du serveur 
+* Accès au serveur 
+* Communications avec le serveur 
+* Données sauvegardées sur le serveur
+
 ## 2. Menaces et leurs contre-mesure
+
+|Indisponibilité du VPS suite à un problème du fournisseur| 
+
+
 ## 3. Sécurité mise en place
 # DNS
 ## 1. Que faut-il protéger ?
