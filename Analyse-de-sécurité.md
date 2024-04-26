@@ -5,10 +5,21 @@
 * Accès au serveur 
 * Communications avec le serveur 
 * Données sauvegardées sur le serveur
+* Services hébergés sur le serveur 
 
 ## 2. Menaces et leurs contre-mesure
 
-|Indisponibilité du VPS suite à un problème du fournisseur| 
+| Vulnérabilité | Probabilité | Impact | Contre-mesures |
+| --- | --- | --- | --- |
+| Indisponibilité du VPS suite à un problème du fournisseur | Faible | Très élevé : les services et données sont inaccessibles | Backup des fichiers et données / Backup de VPS chez un autre fournisseur |
+| Exploitation de faille dans le système d’exploitation | Elevée | Elevé : Possibilité de gain d'accès root au serveur (fuite de données, risque d’indisponibilité, de détournement,...) | Mises à jour fréquentes de l'OS |
+| Exploitation de failles dans les logiciels applicatifs | Elevée | Elevé : fuite de données, risque d’indisponibilité, de détournement,... | Mise à jour des logiciels |
+| Accès non-autorisé au VPS (vulnérabilité d'authentification/ Brute-force) | Elevée | Elevé : accès à un utilisateur non privilégié ou root sur le serveur | Supprimer l’accès distant à l’utilisateur root / Utiliser de l’authentification forte (mot de passe fort, par clé, ou MFA) / Utiliser un service de prévention d’intrusion comme Fail2Ban |
+| Perte des configurations du VPS | Moyenne | Elevé : Perte de tout le travail | backup des configurations sur un repo Github |
+| Perte des données utilisateurs | Elevée | Faible dans le cadre du cours | Backup des données |
+| Fuite des données utilisateurs | Elevée | Faible dans le cadre de ce cours | Chiffrement des communication / Politique d’authentification forte |
+| Indisponibilité des services à cause d'une attaque DDoS | Elevée | Elevé | Infrastructure anti-DDoS chez le fournisseur |
+
 
 
 ## 3. Sécurité mise en place
