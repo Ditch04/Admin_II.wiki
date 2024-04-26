@@ -36,4 +36,11 @@ Les différentes étapes de la mise en place d'un DNSSEC sont les suivantes :
 6. Vérification de la configuration DNSSEC : la configuration DNSSEC peut être vérifiée à l'aide d'outils qui s'assurent que la zone est correctement signée ainsi que les Records DNSSEC soient bien enregistrés. 
 
 
+### Désactivation du mode récursif du SOA
+
+La désactivation du mode récursif du SOA vise à limiter la fonctionnalité de résolution de noms de domaine offerte par un serveur DNS. 
+
+Le mode récursif du SOA contrôle si le serveur DNS autorise les requêtes provenant d'autres serveurs DNS ou de clients qui demandent la résolution de noms de domaine pour des adresses qu'ils ne peuvent pas résoudre eux-mêmes. Lorsque le mode récursif est désactivé dans le SOA, le serveur DNS ne répondra pas aux requêtes récursives provenant de l'extérieur de la zone qu'il autorise.
+
+En désactivant le mode récursif, on réduit la surface d'attaque du DNS. 
 
