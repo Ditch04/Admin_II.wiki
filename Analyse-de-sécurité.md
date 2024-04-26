@@ -48,3 +48,8 @@ La désactivation du mode récursif du SOA vise à limiter la fonctionnalité de
 Le mode récursif du SOA contrôle si le serveur DNS autorise les requêtes provenant d'autres serveurs DNS ou de clients qui demandent la résolution de noms de domaine pour des adresses qu'ils ne peuvent pas résoudre eux-mêmes. Lorsque le mode récursif est désactivé dans le SOA, le serveur DNS ne répondra pas aux requêtes récursives provenant de l'extérieur de la zone qu'il autorise.
 
 En désactivant le mode récursif, on réduit la surface d'attaque du DNS. 
+
+#MAIL
+
+#WEB 
+
