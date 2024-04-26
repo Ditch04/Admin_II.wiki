@@ -54,4 +54,3 @@ Une attaque de type DoS peut se traduire par la récupération des données du s
 ### récupération
 Si des sauvegardes régulières ont bien été effectuées sur un serveur de backup avant l'attaque, la restauration des données à partir de ces sauvegardes est sûrement la solution la plus efficace pour récupérer les données perdues ou corrompues.
 
-## 6. Amélioration continue
