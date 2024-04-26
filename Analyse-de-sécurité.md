@@ -1,5 +1,7 @@
 # VPS
-
+## 1. Que faut-il protéger ? 
+## 2. Menaces et leurs contre-mesure
+## 3. Sécurité mise en place
 # DNS
 ## 1. Que faut-il protéger ?
 
