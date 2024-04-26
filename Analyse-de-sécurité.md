@@ -24,13 +24,13 @@
 
 ## 3. Sécurité mise en place
 
-* Mise à jour du système d'exploitation
-* Modification du port d'écoute SSH par défaut 
-* Création d'un utilisateur avec des droits restreints 
-* Désactivation de l'accès SSH pour l'utilisateur root 
-* Configuration du pare-feu
-* Installation et configuration de Fail2ban
-* Authentification SSH par clé 
+* Mise à jour du système d'exploitation pour réduire le risque d'exploitation par des attaquants
+* Modification du port d'écoute SSH par défaut afin d'éviter les attaques automatisées qui visent généralement le port par défaut
+* Création d'un utilisateur avec des droits restreints pour réduire la surface d'attaque 
+* Désactivation de l'accès SSH pour l'utilisateur root pour éviter l'attaque brute-force directement sur l'utilisateur root
+* Configuration du pare-feu pour limiter le trafic entrant et sortant 
+* Installation et configuration de Fail2ban pour réduire les intrusions frauduleuses
+* Authentification SSH par clé afin de renforcer la sécurité de l'accès au serveur (plus sécurisé que mot de passe)
 
 
 # DNS
