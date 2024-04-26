@@ -123,10 +123,13 @@ Pour chiffrer les mails, il y a le chiffre chiffrement TLS permet de chiffrer le
 
 ### Légitimer son domaine
 Pour légitimer son domaine et qu’il soit dans la White-liste des anti-spam cités plus haut il faut prouver aux autres serveurs mails que notre domaine est digne de confiance. Il faut donc mettre en place des bonnes pratiques, comme.
--Signer les mails avec DKIM (ce qui permet à un externe de vérifier que l’e-mail est bien valide).
--Annoncer sa politique de gestion anti-spam avec DMARC.
--Publier les IP autorisés pour notre domaine avec SPF (permettre aux autres domaines de vérifier qu’une adresse mail vient bien de notre domaine.)
+* Signer les mails avec DKIM (ce qui permet à un externe de vérifier que l’e-mail est bien valide).
+* Annoncer sa politique de gestion anti-spam avec DMARC.
+* Publier les IP autorisés pour notre domaine avec SPF (permettre aux autres domaines de vérifier qu’une adresse mail vient bien de notre domaine.)
 Après cette mise en place, notre serveur peut passer les tests DNSWL et DNSBL et logiciels anti-spam. Ce qui donnera une légitimité à notre domaine donc il ne sera pas Blacklist et donc il sera disponible.
+
+### Vérifier l'intégrité des données.
+DKIM est aussi utilisé pour vérifier l'intégrité des dons comme chaque mail est signé. La cryptographie asymétrique est utilisée pour fournir cette signature DKIM à chaque mail envoyé. Ce système permet à la personne qui reçois le mail de vérifier que le mail reçu est bien valide grâce à la clé publique pour vérifier la signature DKIM. La mise en place de signatures DKIM va donc permettre de vérifier l'intégrité des données de chaque mail.
 
 ## 5. Prévoir les risques résiduels et organiser la réaction en cas d’incident. 
 
