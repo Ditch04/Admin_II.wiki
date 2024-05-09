@@ -7,6 +7,20 @@ _Nous avons tout d'abord changé les hostname des VPS afin de les rendre plus li
 
 
 ## Mise en place du Swarm 
+* Le manager 
+<img width="352" alt="Screenshot 2024-05-09 at 15 23 44" src="https://github.com/Ditch04/Admin_II/assets/119525664/5871c2e2-8acc-428c-b7e7-fcc2212ab85d">
 
+* Le worker 
+<img width="330" alt="Screenshot 2024-05-09 at 15 23 23" src="https://github.com/Ditch04/Admin_II/assets/119525664/9c81f86f-c809-43c5-b01a-ddced326bbca">
+
+`Docker node ls` depuis le manager 
+
+<img width="955" alt="Screenshot 2024-05-09 at 15 29 08" src="https://github.com/Ditch04/Admin_II/assets/119525664/1c2e5bfd-a419-4b3c-aaa2-4c21c4b6f75b">
+
+
+## DNS Round Robin
+* mise en place d'un Round Robin sur notre DNS 
+
+<img width="637" alt="Screenshot 2024-05-09 at 15 35 56" src="https://github.com/Ditch04/Admin_II/assets/119525664/6a447e82-58aa-42e6-9147-5c83f6e30491">
 
 
