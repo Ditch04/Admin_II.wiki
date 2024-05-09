@@ -7,16 +7,23 @@ _Nous avons tout d'abord changé les hostname des VPS afin de les rendre plus li
 
 
 ## Mise en place du Swarm 
+### Initialisation
 * Le manager 
 <img width="352" alt="Screenshot 2024-05-09 at 15 23 44" src="https://github.com/Ditch04/Admin_II/assets/119525664/5871c2e2-8acc-428c-b7e7-fcc2212ab85d">
 
 * Le worker 
 <img width="330" alt="Screenshot 2024-05-09 at 15 23 23" src="https://github.com/Ditch04/Admin_II/assets/119525664/9c81f86f-c809-43c5-b01a-ddced326bbca">
 
+### Gestion des Node
 `Docker node ls` depuis le manager 
 
 <img width="955" alt="Screenshot 2024-05-09 at 15 29 08" src="https://github.com/Ditch04/Admin_II/assets/119525664/1c2e5bfd-a419-4b3c-aaa2-4c21c4b6f75b">
 
+### Docker Service 
+
+<img width="749" alt="Screenshot 2024-05-09 at 15 41 06" src="https://github.com/Ditch04/Admin_II/assets/119525664/0678197f-93d9-4341-b53d-7fe1d29cef75">
+
+Le service créé est exécuté sur le node manager. 
 
 ## DNS Round Robin
 * mise en place d'un Round Robin sur notre DNS 
