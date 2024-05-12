@@ -190,7 +190,7 @@ Mise à jour régulière des logiciels et des bibliothèques.
 
 
 ### Attaque par injection
-Le contrôle dans les validations des entrées avant tout.
+Si on avait des inputs utilisateurs, alors le contrôle dans les validations des inputs avant tout.
 
 ## 5. Risques résiduels et Organisation des réactions en cas d’incident (détection/réaction/récupération)
 ### DOS (Denial of Service)
