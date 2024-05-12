@@ -32,3 +32,10 @@ Le service créé est exécuté sur le node manager.
 
 
 # TP 9 : High Throughput on Woodytoys 
+
+Test avec un replica
+<img width="1429" alt="test 1 replic" src="https://github.com/Ditch04/Admin_II/assets/92804246/3715a6d2-4909-46ef-9c12-761ffb4e78dd">
+
+
+Test avec 3 replica 
+<img width="1435" alt="test replic 3" src="https://github.com/Ditch04/Admin_II/assets/92804246/2b2f893c-6875-4ad0-9ae2-cb6c76fee1f5">
