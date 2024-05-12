@@ -156,6 +156,8 @@ Un container PHP, Pour extraire les pages PHP des différentes pages des sites w
 
 Un container MARIADB, il est dédié à la gestion de la base de données MariaDB.
 
+Tout ces containers permettent le bon fonctionnement de deux sites web : [www.l1-8.ephec-ti.be](http://www.l1-8.ephec-ti.be/) et [blog.l1-8.ephec-ti.be](http://blog.l1-8.ephec-ti.be/)
+
 ## 2. Vulnérabilités et menaces pesant sur ces biens
 ### DOS (Denial Of Service)
 Le DOS sur un serveur web implique d'inonder un serveur avec un grand nombre de requêtes, le mettant hors service pour les utilisateurs légitimes. Ces attaques paralysent le serveur, provoquant ainsi une interruption du service.
