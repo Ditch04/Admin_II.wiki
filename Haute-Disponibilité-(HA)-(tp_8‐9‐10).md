@@ -40,6 +40,10 @@ commande : Docker info
 
 Le service créé est exécuté sur le node manager. 
 
+
+### Changer le type d’un node
+commande : docker node promote OU docker node demote
+
 ## DNS Round Robin
 * mise en place d'un Round Robin sur notre DNS 
 
