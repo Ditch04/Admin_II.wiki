@@ -3,8 +3,12 @@
 _Nous avons tout d'abord changé les hostname des VPS afin de les rendre plus lisibles_
 
 ## Création et publication de l'image Docker 
+Pour réaliser rendre notre image docker accessible sur dockerhub, nous pouvons effectuer les commande suivantes :
 
-
+1. Création d'un fichier Dockerfile avec les instructions pour construire notre image
+2. Construction de l'image : docker build -t "user_dockerhub"/"image_name":version 
+3. Connexion à DockerHub : docker login
+4. Publication de l'image sur DockerHub : docker push "user_dockerhub"/"image_name":version
 
 ## Mise en place du Swarm 
 ### Initialisation
