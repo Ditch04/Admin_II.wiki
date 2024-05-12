@@ -36,15 +36,15 @@ Commande : Docker info
 
 <img width="955" alt="Screenshot 2024-05-09 at 15 29 08" src="https://github.com/Ditch04/Admin_II/assets/119525664/1c2e5bfd-a419-4b3c-aaa2-4c21c4b6f75b">
 
+### Changer le type d’un node
+Commande : docker node promote OU docker node demote
+
+
 ### Docker Service 
 
 <img width="749" alt="Screenshot 2024-05-09 at 15 41 06" src="https://github.com/Ditch04/Admin_II/assets/119525664/0678197f-93d9-4341-b53d-7fe1d29cef75">
 
 Le service créé est exécuté sur le node manager. 
-
-
-### Changer le type d’un node
-Commande : docker node promote OU docker node demote
 
 ## DNS Round Robin
 * mise en place d'un Round Robin sur notre DNS 
