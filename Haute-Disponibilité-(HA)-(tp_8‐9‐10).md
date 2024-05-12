@@ -3,6 +3,9 @@
 _Nous avons tout d'abord changé les hostname des VPS afin de les rendre plus lisibles_
 
 ## Création et publication de l'image Docker 
+### Observation
+DockerHub fonctionne comme un dépot distant pour les images Docker. Dans ce TP, nous exploitons ce service pour stocker une image Docker. Initialement, nous construisons cette image localement, puis nous la transférons vers DockerHub en utilisant la commande "docker push". Cette opération garantit que notre image est disponible à tout moment et de n'importe où, à condition que les serveurs DockerHub soient accessibles.
+### Analyse
 Pour réaliser rendre notre image docker accessible sur dockerhub, nous pouvons effectuer les commande suivantes :
 
 1. Création d'un fichier Dockerfile avec les instructions pour construire notre image
