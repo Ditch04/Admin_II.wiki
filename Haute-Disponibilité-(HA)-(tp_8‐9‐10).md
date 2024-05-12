@@ -27,7 +27,8 @@ commande :
 commande : docker swarm join "token_obtenue_durant_init"
 
 ### Vérification du docker host dans Docker Swarm
-docker info
+commande : Docker info
+
 ### Gestion des Node
 `Docker node ls` depuis le manager 
 
