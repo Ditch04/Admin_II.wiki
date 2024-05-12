@@ -17,10 +17,10 @@ Pour réaliser rendre notre image docker accessible sur dockerhub, nous pouvons 
 ### Initialisation
 * Le manager 
 <img width="352" alt="Screenshot 2024-05-09 at 15 23 44" src="https://github.com/Ditch04/Admin_II/assets/119525664/5871c2e2-8acc-428c-b7e7-fcc2212ab85d">
-
+commande : docker swarm init
 * Le worker 
 <img width="330" alt="Screenshot 2024-05-09 at 15 23 23" src="https://github.com/Ditch04/Admin_II/assets/119525664/9c81f86f-c809-43c5-b01a-ddced326bbca">
-
+commande : docker swarm join <token_obtenue_durant_init>
 ### Gestion des Node
 `Docker node ls` depuis le manager 
 
