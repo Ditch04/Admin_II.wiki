@@ -24,10 +24,10 @@ commande :
 * Le worker 
 <img width="330" alt="Screenshot 2024-05-09 at 15 23 23" src="https://github.com/Ditch04/Admin_II/assets/119525664/9c81f86f-c809-43c5-b01a-ddced326bbca">
 
-commande : docker swarm join "token_obtenue_durant_init"
+Commande : docker swarm join "token_obtenue_durant_init"
 
 ### Vérification du docker host dans Docker Swarm
-commande : Docker info
+Commande : Docker info
 
 ### Gestion des Node
 `Docker node ls` depuis le manager 
@@ -42,7 +42,7 @@ Le service créé est exécuté sur le node manager.
 
 
 ### Changer le type d’un node
-commande : docker node promote OU docker node demote
+Commande : docker node promote OU docker node demote
 
 ## DNS Round Robin
 * mise en place d'un Round Robin sur notre DNS 
