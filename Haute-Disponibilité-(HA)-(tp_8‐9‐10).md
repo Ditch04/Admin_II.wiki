@@ -92,6 +92,18 @@ Pour cela nous avons utilisé redit. Redit est une base de données clé-valeur 
 
 ## CDN
 
+Utilisation de gcore pour gérer toutes nos ressources statiques. 
+
+Nous avons suivi la procédure de création d'un custom domain name via CDN. 
+
+Pour rendre cela effectif nous devons modifier notre fichier de zone : 
+
+<img width="730" alt="Screenshot 2024-05-13 at 10 49 34" src="https://github.com/Ditch04/Admin_II/assets/119525664/a9f23403-7705-4e69-9407-e1c9028ec79a">
+
+ainsi que le fichier index.html : 
+
+<img width="1133" alt="Screenshot 2024-05-13 at 10 46 14" src="https://github.com/Ditch04/Admin_II/assets/119525664/d8cc2dab-bf15-42ab-82d4-4af47cb35d81">
+
 
 ## Database
 ### Observation
