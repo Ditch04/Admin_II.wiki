@@ -6,7 +6,7 @@ _Nous avons tout d'abord changé les hostname des VPS afin de les rendre plus li
 ### Observation
 DockerHub fonctionne comme un dépot distant pour les images Docker. Dans ce TP, nous exploitons ce service pour stocker une image Docker. Initialement, nous construisons cette image localement, puis nous la transférons vers DockerHub en utilisant la commande "docker push". Cette opération garantit que notre image est disponible à tout moment et de n'importe où, à condition que les serveurs DockerHub soient accessibles.
 ### Analyse
-Pour réaliser rendre notre image docker accessible sur dockerhub, nous pouvons effectuer les commande suivantes :
+Pour rendre notre image docker accessible sur dockerhub, nous pouvons effectuer les commandes suivantes :
 
 1. Création d'un fichier Dockerfile avec les instructions pour construire notre image
 2. Construction de l'image : docker build -t "user_dockerhub"/"image_name":version 
@@ -26,7 +26,7 @@ commande :
 * Le worker 
 <img width="330" alt="Screenshot 2024-05-09 at 15 23 23" src="https://github.com/Ditch04/Admin_II/assets/119525664/9c81f86f-c809-43c5-b01a-ddced326bbca">
 
-Commande : docker swarm join "token_obtenue_durant_init"
+Commande : docker swarm join "token_obtenu_durant_init"
 
 ### Vérification du docker host dans Docker Swarm
 Commande : Docker info
@@ -56,15 +56,15 @@ Le service créé est exécuté sur le node manager.
 ## Docker stack
 Cette partie consiste à mettre en commun les ressources (containers) via un docker compose grâce à docker stack.
 
-Commande : docker stack deploy -c docker-compose.yml <nom_choisis_de_stack>
+Commande : docker stack deploy -c docker-compose.yml <nom_choisi_de_stack>
 
 resultat :
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/fc0e6e4c-031e-4a72-99d9-9c4f8b0d4590)
 
-L'objectif du docker stack de ce TP09 est de deployer woodytoys sur Swarm.
-Une modification du fichier docker-compose.yml pour le bon lancement des services et du build_push.sh pour publier les images sur un docker hub. Cette étape est donc nécessaire pour déployé correctement les ressources fournis sur notre swarm.
+L'objectif du docker stack de ce TP09 est de déployer woodytoys sur Swarm.
+Une modification du fichier docker-compose.yml pour le bon lancement des services et du build_push.sh pour publier les images sur un docker hub sont nécessaires. Cette étape permet de déployer correctement les ressources fournies sur notre swarm.
 
-Après la modification de ces fichiers, le lancement des services via notre docker swarm ce fait en ligne commande.
+Après la modification de ces fichiers, le lancement des services via notre docker swarm se fait en ligne commande.
 
 Concernant les performances de notre infrastructure, nous pourrions utiliser la commande time wget -r <votre_url> pour mesurer le temps nécessaire pour récupérer les ressources de l'URL demandée. Cela nous permettrait d'avoir une idée de la réactivité de notre système. En combinant cette commande de mesure de temps avec des outils ou des techniques qui simulent un trafic important, nous pourrions observer la réaction de notre infrastructure.
 
@@ -78,9 +78,10 @@ Test avec 3 replica
 ## Mise en place d’une cache
 ### Objectif
 Accélérer le site woodytoys avec la mise en place d'une cache pour les réponses de la base de données.
+
 ### Implémentation
-Pour réduire les accès répétés à la base de données, nous avons mis en place un système de cache aside. Les données les plus souvent consultées sont temporairement conservées dans un cache par l'application. Lorsqu'une requête de données est effectuée, le système vérifie si ces données sont présentes dans le cache avant de solliciter la base de données. Si elles s'y trouvent, elles sont directement renvoyées à l'application.
-Pour cela nous avons utilisé redit. Redit est une base de données clé-valeur en mémoire et il permet d’enregistrer une valeur avec un temps d’expiration, ce qui nous sera très utile pour configurer notre cache.
+Pour réduire les accès répétés à la base de données, nous avons mis en place un système de cache aside. Les données les plus souvent consultées sont temporairement conservées dans une cache par l'application. Lorsqu'une requête de données est effectuée, le système vérifie si ces données sont présentes dans la cache avant de solliciter la base de données. Si elles s'y trouvent, elles sont directement renvoyées à l'application.
+Pour cela nous avons utilisé redit. Redit est une base de données clé-valeur en mémoire et permet d’enregistrer une valeur avec un temps d’expiration, ce qui nous sera très utile pour configurer notre cache.
 
 
 
@@ -94,8 +95,8 @@ L'implémentation d'une solution de réplication de bases de données offre la p
 La réplication de bases de données, comme la réplication maître-esclave, est un processus où les données d'une base de données sont copiées de manière asynchrone sur une ou plusieurs autres bases de données, dans ce cas ci une seule.
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/e231fb04-5701-44b4-8fe6-9eaa84801774)
 
-Le serveur de base de données principal (**maitre**) détient la source de données principale. Toutes les écritures (INSERT, UPDATE, DELETE) sont effectuées sur cette base de données.
-Le serveur de base de données **esclave** est une réplique du maître. Il copie de manière asynchrone les données du maître et peut être utilisé pour lire les données. Les écritures n'y sont pas autorisées sur les serveurs esclaves.
+Le serveur de base de données principal (**maître**) détient la source de données principale. Toutes les écritures (INSERT, UPDATE, DELETE) sont effectuées sur cette base de données.
+Le serveur de base de données **esclave** est une réplique du maître. Il copie de manière asynchrone les données du maître et peut être utilisé pour lire les données. Les écritures ne sont pas autorisées sur les serveurs esclaves.
 
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/f37fd4ea-0e19-4da7-b854-ac0fa74f8644)
 
