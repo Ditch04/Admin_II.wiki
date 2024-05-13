@@ -98,5 +98,7 @@ Le serveur de base de données principal (**maitre**) détient la source de donn
 Le serveur de base de données esclave est une réplique du maître. Il copie de manière asynchrone les données du maître et peut être utilisé pour lire les données. Les écritures n'y sont pas autorisées sur les serveurs esclaves.
 ### Avantage
 Haute disponibilité : En cas de panne du serveur maître, l'un des serveurs esclaves peut être rapidement promu en tant que nouveau maître, assurant ainsi une continuité du service.
+
 Répartition de la charge : En distribuant les requêtes de lecture entre le maître et les esclaves, la réplication maître-esclave permet de réduire la charge sur le serveur principal, ce qui peut améliorer les performances globales du système.
+
 Sauvegarde et restauration : Les serveurs esclaves peuvent être utilisés pour effectuer des sauvegardes sans impacter les opérations sur le serveur maître. De plus, en cas de défaillance du maître, un esclave peut être rapidement rétabli en tant que maître.
