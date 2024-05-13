@@ -95,7 +95,7 @@ La réplication de bases de données, comme la réplication maître-esclave, est
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/e231fb04-5701-44b4-8fe6-9eaa84801774)
 
 Le serveur de base de données principal (**maitre**) détient la source de données principale. Toutes les écritures (INSERT, UPDATE, DELETE) sont effectuées sur cette base de données.
-Le serveur de base de données esclave est une réplique du maître. Il copie de manière asynchrone les données du maître et peut être utilisé pour lire les données. Les écritures n'y sont pas autorisées sur les serveurs esclaves.
+Le serveur de base de données **esclave **est une réplique du maître. Il copie de manière asynchrone les données du maître et peut être utilisé pour lire les données. Les écritures n'y sont pas autorisées sur les serveurs esclaves.
 ### Avantage
 - Haute disponibilité : En cas de panne du serveur maître, l'un des serveurs esclaves peut être rapidement promu en tant que nouveau maître, assurant ainsi une continuité du service.
 
