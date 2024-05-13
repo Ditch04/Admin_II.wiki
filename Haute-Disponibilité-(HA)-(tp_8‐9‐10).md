@@ -89,3 +89,4 @@ Pour cela nous avons utilisé redit. Redit est une base de données clé-valeur 
 
 ## Database
 L'implémentation d'une solution de réplication de bases de données offre la possibilité de diminuer considérablement la charge sur le serveur principal, ce qui se traduit par une amélioration des performances générales de l'application.
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/e231fb04-5701-44b4-8fe6-9eaa84801774)
