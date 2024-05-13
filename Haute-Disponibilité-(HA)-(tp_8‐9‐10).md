@@ -53,6 +53,11 @@ Le service créé est exécuté sur le node manager.
 
 
 # TP 9 : High Throughput on Woodytoys 
+## Docker stack
+Cette partie consiste à mettre en commun les ressources (containers) via un docker compose grâce à docker stack.
+commande :docker stack deploy -c docker-compose.yml <nom_choisis_de_stack>
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/fc0e6e4c-031e-4a72-99d9-9c4f8b0d4590)
+
 
 Test avec un replica
 <img width="1429" alt="test 1 replic" src="https://github.com/Ditch04/Admin_II/assets/92804246/3715a6d2-4909-46ef-9c12-761ffb4e78dd">
