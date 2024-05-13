@@ -74,3 +74,18 @@ Test avec un replica
 
 Test avec 3 replica 
 <img width="1435" alt="test replic 3" src="https://github.com/Ditch04/Admin_II/assets/92804246/2b2f893c-6875-4ad0-9ae2-cb6c76fee1f5">
+
+## Mise en place d’une cache
+### Objectif
+Accélérer le site woodytoys avec la mise en place d'une cache pour les réponses de la base de données.
+### Implémentation
+Pour réduire les accès répétés à la base de données, nous avons mis en place un système de cache aside. Les données les plus souvent consultées sont temporairement conservées dans un cache par l'application. Lorsqu'une requête de données est effectuée, le système vérifie si ces données sont présentes dans le cache avant de solliciter la base de données. Si elles s'y trouvent, elles sont directement renvoyées à l'application.
+Pour cela nous avons utilisé redit. Redit est une base de données clé-valeur en mémoire et il permet d’enregistrer une valeur avec un temps d’expiration, ce qui nous sera très utile pour configurer notre cache.
+
+
+
+## CDN
+
+
+## Database
+L'implémentation d'une solution de réplication de bases de données offre la possibilité de diminuer considérablement la charge sur le serveur principal, ce qui se traduit par une amélioration des performances générales de l'application.
