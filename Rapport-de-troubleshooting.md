@@ -3,11 +3,10 @@
 ## Description du problème 
 
 Notre site web est bien joignable via son url mais la récupération de certaines données ne se fait pas. Nous rencontrons une erreur lorsqu'il s'agit d'afficher une page différente où on devrait pouvoir voir les différents produits. 
-
-## Collecte des symptômes
-
 Quand je me connecte à mon site web (http://www.l1-8.ephec-ti.be/products.php) je ne vois pas la table des produits que je suis censé voir. Et mon site (http://www.l1-8.ephec-ti.be) lui affiche pourtant bien ce qu'il doit afficher.
 ![1](https://github.com/Ditch04/Admin_II/assets/92804246/6f72f1af-1a36-4c99-941c-6578e4be41e7)
+
+## Collecte des symptômes
 
 Je vérifie donc si mes containers tournent bien (web, db et PHP) avec 'docker ps'. Et oui, ils tournent tous correctement.
 <img width="1443" alt="2" src="https://github.com/Ditch04/Admin_II/assets/92804246/d69191f1-5060-4059-8199-599101727f97">
