@@ -61,12 +61,17 @@ Commande : docker stack deploy -c docker-compose.yml <nom_choisi_de_stack>
 resultat :
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/fc0e6e4c-031e-4a72-99d9-9c4f8b0d4590)
 
+### Objectif
 L'objectif du docker stack de ce TP09 est de déployer woodytoys sur Swarm.
+
+### Implémentation
+
 Une modification du fichier docker-compose.yml pour le bon lancement des services et du build_push.sh pour publier les images sur un docker hub sont nécessaires. Cette étape permet de déployer correctement les ressources fournies sur notre swarm.
 
 Après la modification de ces fichiers, le lancement des services via notre docker swarm se fait en ligne commande.
 
-Concernant les performances de notre infrastructure, nous pourrions utiliser la commande time wget -r <votre_url> pour mesurer le temps nécessaire pour récupérer les ressources de l'URL demandée. Cela nous permettrait d'avoir une idée de la réactivité de notre système. En combinant cette commande de mesure de temps avec des outils ou des techniques qui simulent un trafic important, nous pourrions observer la réaction de notre infrastructure.
+### Observations
+Concernant les performances de notre infrastructure, nous pouvons utiliser la commande time wget -r <votre_url> pour mesurer le temps nécessaire pour récupérer les ressources de l'URL demandée. Cela nous permet d'avoir une idée de la réactivité de notre système. En combinant cette commande de mesure de temps avec des outils ou des techniques qui simulent un trafic important, nous pouvons observer la réaction de notre infrastructure.
 
 Test avec un replica
 <img width="1429" alt="test 1 replic" src="https://github.com/Ditch04/Admin_II/assets/92804246/3715a6d2-4909-46ef-9c12-761ffb4e78dd">
