@@ -56,7 +56,7 @@ Le service créé est exécuté sur le node manager.
 ## Docker stack
 Cette partie consiste à mettre en commun les ressources (containers) via un docker compose grâce à docker stack.
 
-commande :docker stack deploy -c docker-compose.yml <nom_choisis_de_stack>
+Commande : docker stack deploy -c docker-compose.yml <nom_choisis_de_stack>
 
 resultat :
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/fc0e6e4c-031e-4a72-99d9-9c4f8b0d4590)
