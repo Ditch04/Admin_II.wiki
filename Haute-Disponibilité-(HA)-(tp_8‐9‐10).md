@@ -88,5 +88,11 @@ Pour cela nous avons utilisé redit. Redit est une base de données clé-valeur 
 
 
 ## Database
+### Observation
 L'implémentation d'une solution de réplication de bases de données offre la possibilité de diminuer considérablement la charge sur le serveur principal, ce qui se traduit par une amélioration des performances générales de l'application.
+### Analyse
+La réplication de bases de données, comme la réplication maître-esclave, est un processus où les données d'une base de données sont copiées de manière asynchrone sur une ou plusieurs autres bases de données, dans ce cas ci une seule.
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/e231fb04-5701-44b4-8fe6-9eaa84801774)
+
+Le serveur de base de données principal (**maitre**) détient la source de données principale. Toutes les écritures (INSERT, UPDATE, DELETE) sont effectuées sur cette base de données.
+Le serveur de base de données esclave est une réplique du maître. Il copie de manière asynchrone les données du maître et peut être utilisé pour lire les données. Les écritures n'y sont pas autorisées sur les serveurs esclaves.
