@@ -33,11 +33,11 @@ Mes conteneurs tournent correctement, mais mon conteneur dB est sur le réseau '
 
 ## Proposition de solution
 
-Pour résoudre ce problème, il faut ajouter dans le fichier 'docker-compose.yaml' le réseau 'web_db_net' au conteneur php.
+Pour résoudre ce problème, il faut ajouter dans le fichier "docker-compose.yaml" le réseau "web_db_net" au conteneur php.
 
 <img width="1028" alt="7" src="https://github.com/Ditch04/Admin_II/assets/92804246/e69dd648-6a72-49e8-8c7f-5349500f1b13">
 
-A l'aide de la commande 'docker inspect' on voit que le conteneur php est bien connecté au réseau 'web_db_net'.
+A l'aide de la commande **docker inspect** on voit que le conteneur php est bien connecté au réseau "web_db_net".
 
 <img width="772" alt="8" src="https://github.com/Ditch04/Admin_II/assets/92804246/5d558cf1-3e6a-4fa3-875c-fa8fdbea531d">
 
