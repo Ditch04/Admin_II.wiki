@@ -1,12 +1,12 @@
-# Problème affichage des produit sur la page web.
+# Problème Affichage Des produit Sur La Page Web.
 
-## Description du problème 
+## Description Du Problème 
 
 Notre site web est bien joignable via son url mais la récupération de certaines données ne se fait pas. Nous rencontrons une erreur lorsqu'il s'agit d'afficher une page différente où on devrait pouvoir voir les différents produits. 
 Quand je me connecte à mon site web (http://www.l1-8.ephec-ti.be/products.php) je ne vois pas la table des produits que je suis censé voir. Et mon site (http://www.l1-8.ephec-ti.be) lui affiche pourtant bien ce qu'il doit afficher.
 ![1](https://github.com/Ditch04/Admin_II/assets/92804246/6f72f1af-1a36-4c99-941c-6578e4be41e7)
 
-## Collecte des symptômes
+## Collecte Des Symptômes
 
 Je vérifie donc si mes containers tournent bien (web, db et PHP) avec 'docker ps'. Et oui, ils tournent tous correctement.
 <img width="1443" alt="2" src="https://github.com/Ditch04/Admin_II/assets/92804246/d69191f1-5060-4059-8199-599101727f97">
@@ -31,7 +31,7 @@ Je vois que mes deux conteneurs ne sont pas connectés au même réseau et n'ont
 ## Explication du problème
 Mes conteneurs tournent correctement, mais mon conteneur dB est sur le réseau 'web_db_net' et mon conteneur sur 'web_dmz'. Donc c'est normal que je ne vois pas mes produits sur ma page web car comme mes deux conteneurs ne savent pas se joindre, le conteneur PHP ne sait pas récupérer les données de la db et les amener vers le serveur web. Il faut que ces deux conteneurs soient sur un même réseau.
 
-## Proposition de solution
+## Proposition De Solution
 
 Pour résoudre ce problème, il faut ajouter dans le fichier "docker-compose.yaml" le réseau "web_db_net" au conteneur php.
 
