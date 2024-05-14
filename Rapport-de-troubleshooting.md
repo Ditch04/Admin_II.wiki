@@ -26,7 +26,7 @@ log php
 log db
 
 
-Je vois que mes deux conteneurs ne sont pas connectés au même réseau. Il n'ont pas de réseau en commun pour communiquer.
+Je vois que mes deux conteneurs ne sont pas connectés au même réseau et n'ont pas de réseau en commun pour communiquer.
 
 ## Explication du problème
 Mes conteneurs tournent correctement, mais mon conteneur dB est sur le réseau 'web_db_net' et mon conteneur sur 'web_dmz'. Donc c'est normal que je ne vois pas mes produits sur ma page web car comme mes deux conteneurs ne savent pas se joindre, le conteneur PHP ne sait pas récupérer les données de la db et les amener vers le serveur web. Il faut que ces deux conteneurs soient sur un même réseau.
