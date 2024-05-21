@@ -1,3 +1,15 @@
+# Schéma Réseau 
+
+![Schéma Réseau Admin II](https://github.com/Ditch04/Admin_II/assets/119525664/382d9465-9f01-4d15-967c-f5adab0f2dc0)
+
+Le VPS est joignable à l'adresse IP 54.37.14.135 et héberge les différents services de l'infrastructure. 
+Un firewall interne protège l'accès au VPS. 
+
+Les différents services sont dockerisés et répartis en plusieurs zones, représentées concrètement par des docker networks : 
+* Le network net est le réseau principal : il héberge le DNS, le serveur mail et le serveur web.  
+* La DB est connectée au serveur web via un network 'db' séparé. 
+
+
 # VPS
 ## 1. Que faut-il protéger ? 
 
