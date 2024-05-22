@@ -174,11 +174,13 @@ Tout ces containers permettent le bon fonctionnement de deux sites web : [www.l1
 ### DOS (Denial Of Service)
 Le DOS sur un serveur web implique d'inonder un serveur avec un grand nombre de requêtes, le mettant hors service pour les utilisateurs légitimes. Ces attaques paralysent le serveur, provoquant ainsi une interruption du service.
 ### Mauvais contrôles d'accès
-Un mauvais contrôles d'accès peut permettre à des utilisateurs non autorisés d'exploiter des informations auxquelles ils ne devraient pas avoir accès, accéder à des données confidentielles ou perturber le fonctionnement régulier du serveur.
+Un mauvais contrôle d'accès peut permettre à des utilisateurs non autorisés d'exploiter des informations auxquelles ils ne devraient pas avoir accès, accéder à des données confidentielles ou perturber le bon fonctionnement du serveur.
 ### Faille cryptographique
-Une failles cryptographique sur un serveur Web constitue à une faille de sécurité qui met en péril à la fois la confidentialité et l'intégrité des données transmises entre le serveur et les clients.
+Une faille cryptographique sur un serveur web constitue une faille de sécurité qui met en péril à la fois la confidentialité et l'intégrité des données transmises entre le serveur et les clients.
 ### Attaque par injection
 L'attaque par injection est une menace très courante et des plus dangereuses pour les serveurs Web. Elle se produit lorsque les applications web ne vérifient pas correctement les données que les utilisateurs fournissent, ce qui permet aux pirates d'exécuter des requêtes malveillantes sur la base de données du serveur.
+### Interception des communications 
+Les données transitant entre le client et le serveur n'étant pas chiffrées, peuvent être lues à l'interception. Ce qui représente une grosse faille de sécurité et peut compromettre la confidentialité des données.
 
 
 ## 3. Evaluation des risques
@@ -188,23 +190,30 @@ L'attaque par injection est une menace très courante et des plus dangereuses po
 2| Mauvais contrôle d'accès | Moyenne | Fort | Elevé | Isolation des services
 3| Faille cryptographique | Haute | Moyen | Elevé | Mises à jour régulière
 4| Attaque par injection | Faible| Fort| Moyen | Sécurisation des champs d'entrée
-
-
+5| Interception des communications | Moyenne | Fort | Elevé | Utilisation de HTTPS
+6| Confiance des utilisateurs | Faible | Moyenne | Faible | Utilisation de HTTPS
 
 
 ## 4. Contre-mesures pour contrer les risques
-### DOS (Denial Of Service)
-L'installation et la configuration d'un pare-feu laissant passer le trafic des ports nécessaire.
+### Protection DOS (Denial Of Service)
+* Mise en place des mécanismes de protection contre les attaques DDoS, tels que des pare-feu, des systèmes de détection d'intrusion (IDS) et des services de mitigation DDoS.
+* Utilisation des services de CDN (Content Delivery Network) pour distribuer la charge du trafic et atténuer les attaques DDoS en redirigeant le trafic vers des serveurs répartis géographiquement.
 
-### Mauvais contrôle d'accès
-Implémentation d'une authentification robuste
+### Attaque par injections
+* Utilisation des requêtes préparées ou des procédures stockées pour interagir avec la base de données. Cela empêche les attaquants d'injecter du code SQL malveillant en séparant les données des instructions SQL.
+* Validation et filtrage de toutes les entrées utilisateur pour éviter l'exécution de commandes SQL non autorisées. Utilisation des fonctions de filtrage et d'échappement appropriées pour les données entrantes.
 
-### Faille cryptographique
-Mise à jour régulière des logiciels et des bibliothèques.
+### Implémentation du protocole HTTPS 
+* Utilisation du protocole HTTPS pour chiffrer les communications entre le client et le serveur. Cela garantit que les données sont sécurisées et ne peuvent pas être lues en cas d'interception.
+* Mise en œuvre des certificats SSL/TLS valides sur votre serveur web pour établir une connexion sécurisée avec les clients. 
+* Utilisation des outils tels que Certbot pour faciliter l'obtention et la gestion des certificats.
 
+### Sécurisation de la base de données 
 
-### Attaque par injection
-Si on avait des inputs utilisateurs, alors le contrôle dans les validations des inputs avant tout.
+* Isolation de la base de données en utilisant un conteneur Docker différent pour le serveur web et la base de données. Utilisation d'un réseau Docker différent pour les communications serveur web -> DB. 
+* Ne pas stocker les mots de passe de la base de données sur des plateformes ou des dépôts publics tels que GitHub. Utiliser des méthodes sécurisées pour gérer les secrets, comme les Docker Secrets ou des outils de gestion des secrets dédiés.
+* Restreindre l'accès à la base de données en configurant des pare-feu et des listes de contrôle d'accès (ACL) pour autoriser uniquement les connexions provenant des sources légitimes.
+* Application des bonnes pratiques de sécurité, comme la mise à jour régulière du système de gestion de base de données, la limitation des privilèges des utilisateurs, et la sauvegarde régulière et sécurisée des données.
 
 ## 5. Risques résiduels et Organisation des réactions en cas d’incident (détection/réaction/récupération)
 ### DOS (Denial of Service)
