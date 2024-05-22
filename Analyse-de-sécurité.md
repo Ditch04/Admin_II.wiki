@@ -221,10 +221,10 @@ Les données transitant entre le client et le serveur n'étant pas chiffrées, p
 Une attaque Dos peut être détecter lors d'un arrêt net des services.
 
 ### réaction
-Une attaque de type DoS peut se traduire par la récupération des données du serveur hôte ou celles du fournisseur. Si nécessaire, contactez le fournisseur.
+Une attaque de type DoS peut se traduire par la récupération des données du serveur hôte ou celles du fournisseur. Si l'attaque concerne le fournisseur il faut le contacter au plus vite, pour qu'il puisse intervenir et régler cette faille de sécurité.
 
 ### récupération
-Si des sauvegardes régulières ont bien été effectuées sur un serveur de backup avant l'attaque, la restauration des données à partir de ces sauvegardes est sûrement la solution la plus efficace pour récupérer les données perdues ou corrompues.
+Normalement des sauvegardes régulières sont effectuées sur le serveur de backup. Donc après une attaque, la restauration des données à partir de ces sauvegardes est la solution la plus adequate et efficace pour récupérer les données perdues ou corrompues.Et ainsi permettre au service web d'être à nouveau fonctionnel, comme avant l'attaque DoS.
 
 
 
