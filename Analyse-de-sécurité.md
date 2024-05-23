@@ -1,6 +1,6 @@
 # Schéma Réseau 
 
-![Schéma Réseau Admin II](https://github.com/Ditch04/Admin_II/assets/119525664/382d9465-9f01-4d15-967c-f5adab0f2dc0)
+![Schéma Réseau Admin II](https://github.com/Ditch04/Admin_II/assets/119525664/adc0a22e-dace-48c9-bdb2-15fc08fed553)
 
 Le VPS est joignable à l'adresse IP 54.37.14.135 et héberge les différents services de l'infrastructure. 
 Un firewall interne protège l'accès au VPS. 
