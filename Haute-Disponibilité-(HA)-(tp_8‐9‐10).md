@@ -77,9 +77,9 @@ Test avec un replica
 <img width="1429" alt="test 1 replic" src="https://github.com/Ditch04/Admin_II/assets/92804246/3715a6d2-4909-46ef-9c12-761ffb4e78dd">
 
 
-Test avec 3 replica 
+Test avec 3 replicas
 <img width="1435" alt="test replic 3" src="https://github.com/Ditch04/Admin_II/assets/92804246/2b2f893c-6875-4ad0-9ae2-cb6c76fee1f5">
-On voit qu'il n'y a pas de différences significatif.
+On voit qu'il n'y a pas de différence significative.
 
 ## Mise en place d’une cache
 ### Objectif
@@ -88,6 +88,12 @@ Accélérer le site woodytoys avec la mise en place d'une cache pour les répons
 ### Implémentation
 Pour réduire les accès répétés à la base de données, nous avons mis en place un système de cache aside. Les données les plus souvent consultées sont temporairement conservées dans une cache par l'application. Lorsqu'une requête de données est effectuée, le système vérifie si ces données sont présentes dans la cache avant de solliciter la base de données. Si elles s'y trouvent, elles sont directement renvoyées à l'application.
 Pour cela nous avons utilisé redit. Redit est une base de données clé-valeur en mémoire et permet d’enregistrer une valeur avec un temps d’expiration, ce qui nous sera très utile pour configurer notre cache.
+
+Temps de réponse lors de la récupération des données en db : 
+<img width="1512" alt="First:Nocache:nocdn" src="https://github.com/Ditch04/Admin_II/assets/119525664/8def1f72-79f4-4940-87ae-00bd926a9c48">
+
+Temps de réponse lors de la récupération des données en cache :
+<img width="1512" alt="WithCache" src="https://github.com/Ditch04/Admin_II/assets/119525664/5c8348e6-0167-4230-a75d-ca20abc73ed4">
 
 
 
