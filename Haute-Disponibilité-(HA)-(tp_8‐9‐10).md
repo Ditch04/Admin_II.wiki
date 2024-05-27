@@ -4,7 +4,7 @@ _Nous avons tout d'abord changé les hostname des VPS afin de les rendre plus li
 
 ## Création et publication de l'image Docker 
 ### Observation
-DockerHub fonctionne comme un dépot distant pour les images Docker. Dans ce TP, nous exploitons ce service pour stocker une image Docker. Initialement, nous construisons cette image localement, puis nous la transférons vers DockerHub en utilisant la commande "docker push". Cette opération garantit que notre image est disponible à tout moment et de n'importe où, à condition que les serveurs DockerHub soient accessibles.
+DockerHub fonctionne comme un dépot distant pour les images Docker. Dans ce TP, nous exploitons ce service pour stocker une image Docker. Initialement, nous construisons cette image localement, puis nous la transférons vers DockerHub en utilisant la commande `docker push`. Cette opération garantit que notre image est disponible à tout moment et de n'importe où, à condition que les serveurs DockerHub soient accessibles.
 ### Analyse
 Pour rendre notre image docker accessible sur dockerhub, nous pouvons effectuer les commandes suivantes :
 
@@ -14,19 +14,26 @@ Pour rendre notre image docker accessible sur dockerhub, nous pouvons effectuer 
 4. Publication de l'image sur DockerHub : docker push "user_dockerhub"/"image_name":version
 
 ## Mise en place du Swarm 
+### Analyse
+L'utilisation de Docker Swarm va permettre d'améliorer les services disponibles en augmentant la disponibilité et les performances via de la scalabilité horizontale. Docker Swarm nous permet également de mettre à jour facilement les services sans devoir les rendre momentanément indisponibles ainsi que nous donner une meilleure tolérance aux pannes.
+
 ### Initialisation
-* Le manager 
+Le Docker Swarm est initialisé sur le VPS `manager`. C'est ce VPS qui va gérer le Swarm, les différents nodes de ce Swarm et les services proposés. 
+
+Commandes à utiliser sur le manager : 
+
+- docker swarm init
+
+- docker swarm join-token manager --> suivre la commande affichée en sortie
+
 <img width="352" alt="Screenshot 2024-05-09 at 15 23 44" src="https://github.com/Ditch04/Admin_II/assets/119525664/5871c2e2-8acc-428c-b7e7-fcc2212ab85d">
 
-commande : 
+Commande à utiliser sur un worker : 
+- docker swarm join "token_obtenu_durant_init"
 
--docker swarm init
-
--docker swarm join-token manager --> suivre la commande affichée en sortie
-* Le worker 
 <img width="330" alt="Screenshot 2024-05-09 at 15 23 23" src="https://github.com/Ditch04/Admin_II/assets/119525664/9c81f86f-c809-43c5-b01a-ddced326bbca">
 
-Commande : docker swarm join "token_obtenu_durant_init"
+
 
 ### Vérification du docker host dans Docker Swarm
 Commande : Docker info
@@ -42,33 +49,35 @@ Commande : docker node promote OU docker node demote
 
 ### Docker Service 
 
+Lors de la création d'un service, celui-ci est exécuté sur le node manager. 
+
 <img width="749" alt="Screenshot 2024-05-09 at 15 41 06" src="https://github.com/Ditch04/Admin_II/assets/119525664/0678197f-93d9-4341-b53d-7fe1d29cef75">
 
-Le service créé est exécuté sur le node manager. 
 
 ## DNS Round Robin
-* mise en place d'un Round Robin sur notre DNS 
+### Analyse 
+La mise en place d'un DNS Round Robin sur notre DNS va permettre de gérer la répartition de charge sur les différents serveurs. Cette technique est très facile à mettre en place et offre de la redondance, en cas de panne, d'autres serveurs pourront répondre aux requêtes. 
 
-<img width="637" alt="Screenshot 2024-05-09 at 15 35 56" src="https://github.com/Ditch04/Admin_II/assets/119525664/6a447e82-58aa-42e6-9147-5c83f6e30491">
+### Mise en place 
+
+Les lignes suivantes ont été ajoutées au fichier de zone du DNS. 
+
+<img width="637" alt="Screenshot 2024-05-09 at 15 35 56" src="https://github.com/Ditch04/Admin_II/assets/119525664/41b80dcb-f75e-4565-834d-54efa593a84f">
 
 
 # TP 9 : High Throughput on Woodytoys 
-## Docker stack
-Cette partie consiste à mettre en commun les ressources (containers) via un docker compose grâce à docker stack.
-
-Commande : docker stack deploy -c docker-compose.yml <nom_choisi_de_stack>
-
-resultat :
-![image](https://github.com/Ditch04/Admin_II/assets/156319237/fc0e6e4c-031e-4a72-99d9-9c4f8b0d4590)
-
+## Docker Stack
 ### Objectif
-L'objectif du docker stack de ce TP09 est de déployer woodytoys sur Swarm.
+L'objectif de ce TP09 est de déployer woodytoys sur Swarm.
 
 ### Implémentation
 
 Une modification du fichier docker-compose.yml pour le bon lancement des services et du build_push.sh pour publier les images sur un docker hub sont nécessaires. Cette étape permet de déployer correctement les ressources fournies sur notre swarm.
 
-Après la modification de ces fichiers, le lancement des services via notre docker swarm se fait en ligne commande.
+Après la modification de ces fichiers, le lancement des services via notre docker swarm se fait via la commande `docker stack deploy -c docker-compose.yml <votre_stack>`
+
+<img width="1512" alt="Screenshot 2024-05-27 at 13 18 34" src="https://github.com/Ditch04/Admin_II/assets/119525664/ad743b9a-2ed9-4eee-b15e-0c4a243748d9">
+
 
 ### Observations
 Concernant les performances de notre infrastructure, nous pouvons utiliser la commande time wget -r <votre_url> pour mesurer le temps nécessaire pour récupérer les ressources de l'URL demandée. Cela nous permet d'avoir une idée de la réactivité de notre système. En combinant cette commande de mesure de temps avec des outils ou des techniques qui simulent un trafic important, nous pouvons observer la réaction de notre infrastructure.
@@ -83,25 +92,27 @@ On voit qu'il n'y a pas de différence significative.
 
 ## Mise en place d’une cache
 ### Objectif
-Accélérer le site woodytoys avec la mise en place d'une cache pour les réponses de la base de données.
+Accélérer les requêtes et les performances du site woodytoys, réduire la charge sur la base de données et offrir une meilleure expérience utilisateur.
 
 ### Implémentation
 Pour réduire les accès répétés à la base de données, nous avons mis en place un système de cache aside. Les données les plus souvent consultées sont temporairement conservées dans une cache par l'application. Lorsqu'une requête de données est effectuée, le système vérifie si ces données sont présentes dans la cache avant de solliciter la base de données. Si elles s'y trouvent, elles sont directement renvoyées à l'application.
 Pour cela nous avons utilisé redit. Redit est une base de données clé-valeur en mémoire et permet d’enregistrer une valeur avec un temps d’expiration, ce qui nous sera très utile pour configurer notre cache.
 
+### Observations
 Temps de réponse lors de la récupération des données en db : 
-<img width="1512" alt="First:Nocache:nocdn" src="https://github.com/Ditch04/Admin_II/assets/119525664/8def1f72-79f4-4940-87ae-00bd926a9c48">
+
+<img width="1512" alt="First:Nocache:nocdn" src="https://github.com/Ditch04/Admin_II/assets/119525664/9fd0c7ab-26e3-4ba8-857d-6c36a51d28b0">
 
 Temps de réponse lors de la récupération des données en cache :
-<img width="1512" alt="WithCache" src="https://github.com/Ditch04/Admin_II/assets/119525664/5c8348e6-0167-4230-a75d-ca20abc73ed4">
 
+<img width="1512" alt="WithCache" src="https://github.com/Ditch04/Admin_II/assets/119525664/b3b9b5c6-5de6-4235-a8a5-1686a832484b">
 
 
 ## CDN
+### Analyse 
+L'utilisation de CDN va permettre d'améliorer les performances du site web en adressant nos requêtes au serveur le plus proche géographiquement. Un CDN va distribuer les ressources sur des serveurs répartis géographiquement et renvoyer l'utilisateur vers le serveur le plus proche afin d'optimiser le temps de réponse. 
 
-Utilisation de gcore pour gérer toutes nos ressources statiques. 
-
-Nous avons suivi la procédure de création d'un custom domain name via CDN. 
+Nous avons suivi la procédure de création d'un custom domain name via CDN sur Gcore. 
 
 Pour rendre cela effectif nous devons modifier notre fichier de zone : 
 
@@ -111,10 +122,15 @@ ainsi que le fichier index.html :
 
 <img width="1133" alt="Screenshot 2024-05-13 at 10 46 14" src="https://github.com/Ditch04/Admin_II/assets/119525664/d8cc2dab-bf15-42ab-82d4-4af47cb35d81">
 
+Voici les résultats sur le portail de Gcore : 
+
+<img width="1093" alt="Screenshot 2024-05-27 at 13 29 38" src="https://github.com/Ditch04/Admin_II/assets/119525664/fc1094e7-157d-4ee9-a44f-15703f2beab1">
+
 
 ## Database
 ### Observation
 L'implémentation d'une solution de réplication de bases de données offre la possibilité de diminuer considérablement la charge sur le serveur principal, ce qui se traduit par une amélioration des performances générales de l'application.
+
 ### Analyse
 La réplication de bases de données, comme la réplication maître-esclave, est un processus où les données d'une base de données sont copiées de manière asynchrone sur une ou plusieurs autres bases de données, dans ce cas ci une seule.
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/e231fb04-5701-44b4-8fe6-9eaa84801774)
