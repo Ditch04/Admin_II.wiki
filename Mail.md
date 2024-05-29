@@ -53,6 +53,7 @@ Les en-têtes Received montrent clairement que les communications entre les serv
 
 # Prouver que Spam Assassin a bien été activé
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/77b2637c-33d2-472d-9f34-2b8c8068fbf2)
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/239f4dc4-4b34-4131-910d-14f3eecc524a)
 
 
 https://github.com/Ditch04/Admin_II/assets/156319237/d37aa004-fca5-4fac-aac9-aea2dc22dc89
