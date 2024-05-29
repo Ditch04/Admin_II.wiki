@@ -22,6 +22,7 @@ Le fichier de zone contient des enregistrements DNS tels que SOA, NS, et A.
 
 # Dockerfile
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/f33245c7-1aa6-4a37-aa0d-79dede0c181f)
+
 Dans ce dockerfile, on se base sur l'image "bind".
 On lui ajoute les deux fichiers de configuration (ficher de zone + named.conf);
 On met l'utilisateur bind comme propriétaire du dossier /etc/bind pour qu'il puisse l'utiliser;
