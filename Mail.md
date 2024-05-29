@@ -8,7 +8,8 @@
 L'adresse "joe@l1-8.ephec-ti.be" a envoyé un mail a l'adresse "dor@l1-8.ephec-ti.be"
 
 # Le groupe est en mesure d'envoyer et de recevoir un mail avec n'importe quelle adresse mail extérieure
-![image](https://github.com/Ditch04/Admin_II/assets/156319237/a59de81f-c524-4981-b9f0-0d3a616676d9)
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/33374eb7-f67a-404b-94d6-29751a4010a4)
+
 L'adresse "joe@l1-8.ephec-ti.be" a envoyé un mail a l'adresse "HE201996@students.ephec.be"
 # Le Reverse DNS du serveur mail correspond au Forward DNS (record A) du MX du sous-domaine
 
