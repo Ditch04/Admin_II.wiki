@@ -5,6 +5,12 @@
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/a59de81f-c524-4981-b9f0-0d3a616676d9)
 
 # Les communications mail sont chiffrées avec TLS et un certificat valide
-![image](https://github.com/Ditch04/Admin_II/assets/156319237/0815d08a-8675-452a-8220-498cea2ebb1e)
+les sections 'Received' mentionnent l'utilisation de TLS dans les détails de ce mail
 
-![image](https://github.com/Ditch04/Admin_II/assets/156319237/a1ccf9cd-fa36-43c2-b2f2-1fdac1dfbba5)
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/c589f71e-c9d1-401d-828e-74d388f3a044)
+
+`version=TLS1_2` : Indique que la communication a utilisé TLS version 1.2.
+
+Les en-têtes Received montrent clairement que les communications entre les serveurs de messagerie ont été chiffrées en utilisant TLS. Les versions de TLS et les chiffres utilisés sont également spécifiés
+
+TLS 1.2 avec le chiffre TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 pour le Screenshot ici.
