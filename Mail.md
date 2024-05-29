@@ -29,7 +29,7 @@ L'adresse "joe@l1-8.ephec-ti.be" a envoyé un mail a l'adresse "HE201996@student
 # Les communications mail sont chiffrées avec TLS et un certificat valide
 les sections 'Received' mentionnent l'utilisation de TLS dans les détails de ce mail
 
-![image](https://github.com/Ditch04/Admin_II/assets/156319237/c589f71e-c9d1-401d-828e-74d388f3a044)
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/1e3cd6eb-34c7-4156-bae1-e2d607a59c54)
 
 `version=TLS1_2` : Indique que la communication a utilisé TLS version 1.2.
 
