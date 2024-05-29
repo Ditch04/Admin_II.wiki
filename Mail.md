@@ -24,6 +24,8 @@ TLS 1.2 avec le chiffre TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 pour le Screenshot
 # Politique DMARC définie pour le sous-domaine
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/d2d04a9d-8594-4306-b4f8-6de13bf59bdf)
 
-# Le service mail passe les checks de MXToolbox
+# Le service mail passe les checks de MXToolbox et DKIM Validator
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/07a7219a-82c7-468d-8193-6b1509543b4c)
+
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/6e9953c5-bfc3-4312-b50e-76e6cd2c2490)
 
