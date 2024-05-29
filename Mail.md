@@ -29,3 +29,5 @@ TLS 1.2 avec le chiffre TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 pour le Screenshot
 
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/6e9953c5-bfc3-4312-b50e-76e6cd2c2490)
 
+# Prouver que Spam Assassin a bien été activé
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/77b2637c-33d2-472d-9f34-2b8c8068fbf2)
