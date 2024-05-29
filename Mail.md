@@ -1,1 +1,1 @@
-# DNS
+# DNS (fichier de zone)
