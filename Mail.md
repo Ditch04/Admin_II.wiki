@@ -3,10 +3,13 @@
 
 # Le groupe est en mesure d'envoyer depuis une adresse de son sous domaine vers une autre adresse de son sous domaine
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/74a83196-f16b-4f1d-b451-bfe95dd960ea)
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/d6bd0929-99e9-4628-a7de-910b7bd0d15b)
+
+L'adresse "joe@l1-8.ephec-ti.be" a envoyé un mail a l'adresse "dor@l1-8.ephec-ti.be"
 
 # Le groupe est en mesure d'envoyer et de recevoir un mail avec n'importe quelle adresse mail extérieure
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/a59de81f-c524-4981-b9f0-0d3a616676d9)
-
+L'adresse "joe@l1-8.ephec-ti.be" a envoyé un mail a l'adresse "HE201996@students.ephec.be"
 # Le Reverse DNS du serveur mail correspond au Forward DNS (record A) du MX du sous-domaine
 
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/87c21171-b135-43a7-b47b-eab2818aaae6)
