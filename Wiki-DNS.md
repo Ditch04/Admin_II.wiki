@@ -4,7 +4,7 @@ Le fichier named.conf est le fichier de configuration principal pour le serveur 
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/ffaddcb9-fbbd-4144-ad49-1a21bff61f3a)
 
 Options clés:
-* "directory "/etc/bind"": Spécifie le répertoire où BIND stocke ses fichiers de configuration et de zone.
+* " directory "/etc/bind" ": Spécifie le répertoire où BIND stocke ses fichiers de configuration et de zone.
 * 'version "not currently available"': Masque la version du serveur BIND pour des raisons de sécurité, en évitant de divulguer des informations qui pourraient être utilisées dans des attaques ciblées.
 * allow-query { any; }: Permet à tout le monde de faire des requêtes DNS sur ce serveur.
 * 'allow-query-cache { none; }': Empêche la mise en cache des requêtes pour tous les utilisateurs, ce qui peut être une mesure de sécurité ou de performance selon l'environnement.
