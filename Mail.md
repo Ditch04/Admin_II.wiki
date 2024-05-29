@@ -4,6 +4,10 @@
 # Le groupe est en mesure d'envoyer et de recevoir un mail avec n'importe quelle adresse mail extérieure
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/a59de81f-c524-4981-b9f0-0d3a616676d9)
 
+# Le Reverse DNS du serveur mail correspond au Forward DNS (record A) du MX du sous-domaine
+
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/87c21171-b135-43a7-b47b-eab2818aaae6)
+
 # Les communications mail sont chiffrées avec TLS et un certificat valide
 les sections 'Received' mentionnent l'utilisation de TLS dans les détails de ce mail
 
