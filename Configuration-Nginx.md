@@ -14,17 +14,17 @@ Juste après viennent les directives `ssl_certificate `et `ssl_certificate_key` 
 
 Configuration des serveurs virtuels :
 
-* Chaque bloc server {} contient la configuration spécifique de chaque serveur virtuel.
+* les blocs `server {}` contiennent la configuration spécifique de chaque serveur virtuel.
 
-* Les lignes listen spécifient les ports sur lesquels chaque serveur virtuel écoute les requêtes HTTP et HTTPS.
+* Les lignes `listen` spécifient les ports sur lesquels chaque serveur virtuel écoute les requêtes HTTP et HTTPS.
 
-* server_name spécifie le nom du serveur pour lequel cette configuration s'applique.
+* Les lignes `server_name` spécifie le nom du serveur pour lequel cette configuration s'applique.
 
-* return 301 https://$host$request_uri; redirige toutes les requêtes HTTP vers HTTPS.
+* Les lignes `return 301 https://$host$request_uri;` redirige toutes les requêtes HTTP vers HTTPS.
 
 
 
-* La directive root spécifie le répertoire racine où se trouvent les fichiers du site web pour chaque serveur virtuel.
+* Les directives root spécifie le répertoire racine où se trouvent les fichiers du site web pour chaque serveur virtuel.
 
 * Le serveur virtuel hébergeant www.l2-10.ephec-ti.be prend également en charge les scripts PHP grâce à la directive location qui traite les fichiers PHP à l'aide de FastCGI.
 
