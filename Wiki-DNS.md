@@ -15,3 +15,8 @@ Options clés:
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/1c84b300-d567-48b9-87c7-e4dfe7bf9d49)
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/9dbda25e-028f-41f1-bfaa-1901c7154e41)
 
+Le fichier de zone contient des enregistrements DNS tels que SOA, NS, et A.
+* SOA (Start of Authority): Définit le serveur DNS primaire pour la zone et contient des informations cruciales comme le contact administratif et les intervalles de rafraîchissement.
+* NS (Name Server): Spécifie le serveur de noms autoritaire pour la zone.
+* A (Address Record): Associe des noms d'hôte à des adresses IPv4. Par exemple, ns, www, et blog sont tous associés à 54.37.14.135.
+
