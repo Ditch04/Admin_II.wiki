@@ -20,3 +20,9 @@ Le fichier de zone contient des enregistrements DNS tels que SOA, NS, et A.
 * NS (Name Server): Spécifie le serveur de noms autoritaire pour la zone.
 * A (Address Record): Associe des noms d'hôte à des adresses IPv4. Par exemple, ns, www, et blog sont tous associés à 54.37.14.135.
 
+# Dig
+**dig** est un outil de requête DNS utilisé pour interroger les serveurs DNS. Il est utile pour tester la résolution de noms et pour diagnostiquer les problèmes de configuration DNS.
+Commande : dig www.l1-8.ephec-ti.be
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/9c94ec76-7f41-4658-b50e-b08465c34ed0)
+
+
