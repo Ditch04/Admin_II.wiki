@@ -26,5 +26,5 @@ Serveurs virtuels :
 
 * Les directives `root `spécifie le répertoire racine où se trouvent les fichiers du site web pour chaque serveur virtuel.
 
-* Le serveur virtuel hébergeant www.l2-10.ephec-ti.be prend également en charge les scripts PHP grâce à la directive location qui traite les fichiers PHP à l'aide de FastCGI.
+* Le serveur virtuel hébergeant www.l2-10.ephec-ti.be prend en charge les scripts PHP grâce à la directive `location` qui traite les fichiers PHP à l'aide de FastCGI.
 
