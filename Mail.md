@@ -35,7 +35,7 @@ les sections 'Received' mentionnent l'utilisation de TLS dans les détails de ce
 
 Les en-têtes Received montrent clairement que les communications entre les serveurs de messagerie ont été chiffrées en utilisant TLS. Les versions de TLS et les chiffres utilisés sont également spécifiés
 
-TLS 1.2 avec le chiffre TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 pour le Screenshot ici.
+`TLS 1.2` avec le chiffre `TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` pour le Screenshot ici.
 
 # SPF est configuré pour le sous-domaine
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/70575779-b42c-4d91-b49b-2a1c554be2db)
