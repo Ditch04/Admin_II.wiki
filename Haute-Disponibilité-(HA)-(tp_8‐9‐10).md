@@ -161,6 +161,11 @@ Configuration du docker-compose.yml
 
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/8e1e7066-b647-4fc8-9c52-a0ffc44f01a3)
 
+
+<img width="937" alt="route api" src="https://github.com/Ditch04/Admin_II/assets/92804246/3c0f6cf7-d7c1-49eb-abaf-8d67c522745c">
+
+Il faut ajouter les trois nouvelle api des trois micros service dans le fichier configuration du reverse-proxy.
+
 # Utilisation d'un message broker (RabbitMQ)
 Nous avons intégré RabbitMQ comme message broker dans notre application Woodytoys pour permettre une communication asynchrone entre nos microservices.
 
@@ -210,11 +215,7 @@ En utilisant RabbitMQ comme message broker, nous avons obtenu plusieurs avantage
 **Scalabilité** : Les microservices peuvent être mis à l'échelle indépendamment en fonction de la charge de travail. Plusieurs instances d'un microservice peuvent consommer les messages de la même file d'attente RabbitMQ pour répartir la charge de traitement.
 
 # Utilisation d'une API gateway
-Nous avons séparer le service woody_api en trois micros-services : `api_order`, `api_misc` et `api_products`
 
-Configuration du docker-compose.yml
-
-![image](https://github.com/Ditch04/Admin_II/assets/156319237/8e1e7066-b647-4fc8-9c52-a0ffc44f01a3)
 
 Avantage de l'API gateway
 * **Point d'entrée unique** :  L'API Gateway fournit un point d'entrée unique pour toutes les demandes des clients, simplifiant ainsi l'accès aux services back-end.
