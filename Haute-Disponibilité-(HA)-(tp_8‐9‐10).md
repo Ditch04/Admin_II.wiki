@@ -146,3 +146,26 @@ Le serveur de base de données **esclave** est une réplique du maître. Il copi
 - Répartition de la charge : En distribuant les requêtes de lecture entre le maître et les esclaves, la réplication maître-esclave permet de réduire la charge sur le serveur principal, ce qui peut améliorer les performances globales du système.
 
 - Sauvegarde et restauration : Les serveurs esclaves peuvent être utilisés pour effectuer des sauvegardes sans impacter les opérations sur le serveur maître. De plus, en cas de défaillance du maître, un esclave peut être rapidement rétabli en tant que maître.
+
+# Découpage en microservices
+
+# Utilisation d'un message broker (RabbitMQ)
+Nous avons intégré RabbitMQ comme message broker dans notre application Woodytoys pour permettre une communication asynchrone entre nos microservices.
+
+RabbitMQ est comme un intermédiaire permettant aux microservices d'échanger des messages de manière découplée.
+
+Configuration de la connexion à RabbitMQ :
+
+Dans le fichier `main.py`, Utilisation de la bibliothèque pika :
+
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/278eb8ba-d40e-4413-8ef3-7e2f4cb072d2)
+
+Nous avons récupéré l'hôte RabbitMQ à partir de la variable d'environnement RABBITMQ_HOST
+
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/df296dc9-b2db-47d4-bbe9-cc1a846f92df)
+
+Établissement de connexion à RabbitMQ en utilisant pika.BlockingConnection 
+* ligne de commande :  **`connection = pika.BlockingConnection(pika.ConnectionParameters(rabbitmq))`**
+
+Création d'un canal (channel) pour interagir avec RabbitMQ:
+* ligne de commande : `**channel = connection.channel()**`
