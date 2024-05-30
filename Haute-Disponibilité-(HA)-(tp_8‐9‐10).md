@@ -80,7 +80,7 @@ Après la modification de ces fichiers, le lancement des services via notre dock
 
 
 ### Observations
-Concernant les performances de notre infrastructure, nous pouvons utiliser la commande time wget -r <votre_url> pour mesurer le temps nécessaire pour récupérer les ressources de l'URL demandée. Cela nous permet d'avoir une idée de la réactivité de notre système. En combinant cette commande de mesure de temps avec des outils ou des techniques qui simulent un trafic important, nous pouvons observer la réaction de notre infrastructure.
+Concernant les performances de notre infrastructure, nous pouvons utiliser la commande `time wget -r <votre_url>` pour mesurer le temps nécessaire pour récupérer les ressources de l'URL demandée. Cela nous permet d'avoir une idée de la réactivité de notre système. En combinant cette commande de mesure de temps avec des outils ou des techniques qui simulent un trafic important, nous pouvons observer la réaction de notre infrastructure.
 
 Test avec un replica
 <img width="1429" alt="test 1 replic" src="https://github.com/Ditch04/Admin_II/assets/92804246/3715a6d2-4909-46ef-9c12-761ffb4e78dd">
