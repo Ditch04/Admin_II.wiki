@@ -49,3 +49,11 @@ Ce fichier permet de créer une image php depuis l'image php:8.3-fpm
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/58053896-eef0-4458-b663-fa9315421d8c)
 
 C'est le script php pour la page www.l1-8.ephec-ti.be/products.php qui va se connecter à la base de donnée et remplir un tableau en fonction du contenu.
+
+# woodytoys.sql
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/7ade22e1-ed8c-4eef-91e9-507afeb0b648)
+
+Ce fichier permet de créer les tables dans la base de données.
+
+# my-resolve.conf
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/630e92fe-0d68-44ca-a975-47139dc92e21)
