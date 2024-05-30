@@ -32,7 +32,7 @@ Serveurs virtuels :
 # Configuration docker-compose.yml
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/e9fed3c8-2b05-40e7-a7fe-903afce049ac)
 
-On a 3 container(web, php, db) dans deux réseaux (dmz, db_net).
+On a 3 container (`web`, `php`, `db`) dans deux réseaux (`dmz`, `db_net`).
 
 Le web mappe les ports 80 et 443 pour recevoir des requêtes http et https et a accès au dossier des pages web et aux certificats (dans des volumes docker).
 
