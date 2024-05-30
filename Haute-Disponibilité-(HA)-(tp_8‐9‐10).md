@@ -88,6 +88,8 @@ Test avec un replica
 
 Test avec 3 replicas
 <img width="1435" alt="test replic 3" src="https://github.com/Ditch04/Admin_II/assets/92804246/2b2f893c-6875-4ad0-9ae2-cb6c76fee1f5">
+
+### Conclusion
 On voit qu'il n'y a pas de différence significative.
 
 ## Mise en place d’une cache
