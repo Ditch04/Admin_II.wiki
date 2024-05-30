@@ -1,3 +1,5 @@
+Voilà la vidéo du DNS: [vidéo](https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/Ecvn3pVNRCJDlbdSTbjV8hABbQl86avnD6rGNl_79VaLxg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Id2UAN)
+
 # named.conf
 Le fichier named.conf est le fichier de configuration principal pour le serveur BIND DNS. Il définit les paramètres globaux et où trouver d'autres fichiers de configuration spécifiques.
 
