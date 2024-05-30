@@ -225,3 +225,27 @@ Avantage de l'API gateway
 * **Point d'entrée unique** :  L'API Gateway fournit un point d'entrée unique pour toutes les demandes des clients, simplifiant ainsi l'accès aux services back-end.
 * **Agilité et Flexibilité** : En permettant une abstraction des services back-end, l'API Gateway facilite les modifications et les évolutions des services sans impacter directement les clients.
 * **Sécurité Améliorée** : Elle peut gérer l'authentification, l'autorisation, et d'autres aspects de la sécurité, comme la limitation du débit (rate limiting) et la prévention des attaques DDoS.
+
+# cmd souvent utilisé:
+
+- docker build -t votre_user_sur_docker_hub/image_name:version .
+
+- docker login
+
+- docker push votre_user_sur_docker_hub/image_name:version
+
+- docker swarm init
+
+- docker swarm join-token manager ou worker
+
+- docker info (et regardez dans la section 'swarm')
+
+- docker service create --name web -p 8080:80 --replicas 2 votre_user/votre_image:version
+
+- docker stack deploy -c docker-compose.yml <votre_stack>
+
+- docker stack rm stack_1
+
+- time wget -r <votre_url>
+
+- docker service scale web=5
