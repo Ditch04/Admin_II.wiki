@@ -168,4 +168,9 @@ Nous avons récupéré l'hôte RabbitMQ à partir de la variable d'environnement
 * ligne de commande :  **`connection = pika.BlockingConnection(pika.ConnectionParameters(rabbitmq))`**
 
 Création d'un canal (channel) pour interagir avec RabbitMQ:
-* ligne de commande : `**channel = connection.channel()**`
+* ligne de commande : **`channel = connection.channel()`**
+
+Avant de pouvoir envoyer ou recevoir des messages, nous devons déclarer une file d'attente dans RabbitMQ :
+* ligne de commande : **`channel.queue_declare(queue='order_queue', durable=True)`**
+
+Nous avons déclaré une file d'attente nommée 'order_queue' qui sera utilisée pour stocker les messages relatifs aux commandes.
