@@ -59,3 +59,8 @@ Ce fichier permet de créer les tables dans la base de données.
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/630e92fe-0d68-44ca-a975-47139dc92e21)
 
 Ce fichier permet d'autoriser la résolution de noms dans la configuration.
+
+# Dockerfile (nginx)
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/359fdf2a-032e-4d72-82a4-0a3e06764e8d)
+
+Ce Dockerfile configure un serveur Nginx capable de servir des pages web en HTTP et HTTPS, en obtenant et en gérant automatiquement les certificats SSL/TLS via Let's Encrypt.
