@@ -34,8 +34,18 @@ Serveurs virtuels :
 
 On a 3 container (`web`, `php`, `db`) dans deux réseaux (`dmz`, `db_net`).
 
-Le web mappe les ports 80 et 443 pour recevoir des requêtes http et https et a accès au dossier des pages web et aux certificats (dans des volumes docker).
+Le `web `mappe les ports 80 et 443 pour recevoir des requêtes http et https et a accès au dossier des pages web et aux certificats (dans des volumes docker).
 
-Pour le container php, on définit des variables qui seront utilisées dans le script php et on lui donne aussi accès au volume des pages web.
+Pour le container `php`, on définit des variables qui seront utilisées dans le script php et on lui donne aussi accès au volume des pages web.
 
-Le container mariadb définit des variables pour que les autres composants puisse trouver les informations sur le mot de passe etc ; et a accès à deux volumes docker pour sa configuration.
+Le container `mariadb` définit des variables pour que les autres composants puisse trouver les informations sur le mot de passe etc ; et a accès à deux volumes docker pour sa configuration.
+
+# Dockerfile (php)
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/31eb1d90-eb38-48a3-91fd-3182298d056f)
+
+Ce fichier permet de créer une image php depuis l'image php:8.3-fpm
+
+# products.php
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/58053896-eef0-4458-b663-fa9315421d8c)
+
+C'est le script php pour la page www.l1-8.ephec-ti.be/products.php qui va se connecter à la base de donnée et remplir un tableau en fonction du contenu.
