@@ -187,9 +187,9 @@ Le message est envoyé à la file d'attente `order_queue `(spécifiée par routi
 
 En utilisant RabbitMQ comme message broker, nous avons obtenu plusieurs avantages :
 
-**Découplage des microservices **: Les microservices peuvent communiquer de manière asynchrone sans dépendre directement les uns des autres. L'envoi d'un message à RabbitMQ permet à un microservice de déléguer une tâche à un autre microservice sans avoir à attendre une réponse immédiate.
+**Découplage des microservices** : Les microservices peuvent communiquer de manière asynchrone sans dépendre directement les uns des autres. L'envoi d'un message à RabbitMQ permet à un microservice de déléguer une tâche à un autre microservice sans avoir à attendre une réponse immédiate.
 
 **Résilience** : En cas de panne d'un microservice consommateur, les messages restent dans la file d'attente RabbitMQ jusqu'à ce que le microservice soit à nouveau disponible pour les traiter. Cela évite la perte de messages et assure une reprise transparente du traitement.
 
-**Scalabilité **: Les microservices peuvent être mis à l'échelle indépendamment en fonction de la charge de travail. Plusieurs instances d'un microservice peuvent consommer les messages de la même file d'attente RabbitMQ pour répartir la charge de traitement.
+**Scalabilité** : Les microservices peuvent être mis à l'échelle indépendamment en fonction de la charge de travail. Plusieurs instances d'un microservice peuvent consommer les messages de la même file d'attente RabbitMQ pour répartir la charge de traitement.
 
