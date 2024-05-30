@@ -151,7 +151,7 @@ Le serveur de base de données **esclave** est une réplique du maître. Il copi
 
 ### Inconvénient 
 - Point de défaillance unique : Si le serveur maître tombe en panne, les écritures ne peuvent plus être effectuées jusqu'à ce qu'un nouveau maître soit désigné.
-- Consistance retardée : Les données peuvent ne pas être immédiatement synchronisées entre le maître et les esclaves, ce qui peut entraîner une lecture de données obsolètes.
+- Consistance retardée : Les données peuvent ne pas être immédiatement synchronisées entre le maître et les esclaves, ce qui peut entraîner une lecture de données obsolète.
 
 
 # TP 10 : High Scalability On Woodytoys
