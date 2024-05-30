@@ -10,7 +10,7 @@ Options clés:
 * **allow-query { any; }**: Permet à tout le monde de faire des requêtes DNS sur ce serveur.
 * **allow-query-cache { none; }**: Empêche la mise en cache des requêtes pour tous les utilisateurs, ce qui peut être une mesure de sécurité ou de performance selon l'environnement.
 * **recursion no**: Désactive la récursion DNS. Cela signifie que le serveur répondra uniquement aux requêtes pour les zones dont il est autoritaire et ne cherchera pas de réponses sur d'autres serveurs DNS pour le compte des clients.
-* **inline-signing yes** +** dnssec-policy default**: Pour que Bind9 se charge de la génération de clés pour la zone, et de la signature des Resources Records.
+* **inline-signing yes** + **dnssec-policy default**: Pour que Bind9 se charge de la génération de clés pour la zone, et de la signature des Resources Records.
 
 # l1-8.zone
 
