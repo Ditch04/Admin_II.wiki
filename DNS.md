@@ -37,4 +37,24 @@ Et finalement on lance le serveur bind.
 Commande : dig www.l1-8.ephec-ti.be
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/9c94ec76-7f41-4658-b50e-b08465c34ed0)
 
+# DNSSEC
+
+Pour implémenter DNSSEC il faut ajouter les ligne suivante dans le fichier zone:
+
+  inline-signing yes; #indique que les signatures seront stockées dans un fichier séparé du fichier de zone original
+  dnssec-policy default; #indique que Bind va utiliser la politique par défaut pour le DNSSEC(ex : algorithme cryptographique, type de clés, durée de vie de la clé, …)
+
+<img width="731" alt="ds recorde" src="https://github.com/Ditch04/Admin_II/assets/92804246/e1caed35-7a66-417b-ae5b-e0cdcdc9fd91">
+Permet de récupérer le DS recorde qui normalement doit etre ajouter a la zone parent.
+DS record:
+
+l1-8.ephec-ti.be. IN DS 47477 13 2 0D5A41DD818A249219BD191300C893D561E391139B131C6FFF81140351091650
+
+![test](https://github.com/Ditch04/Admin_II/assets/92804246/f059b9b9-3849-493b-81fc-a9ef9605ebce)
+On peut voir avec ce teste que le DNSSEC est bien implémenté a notre service DNS sauf pour la zone parent comme on ne sais pas mettre le DS recorde dans la zone parent.
+
+<img width="1443" alt="rrsig" src="https://github.com/Ditch04/Admin_II/assets/92804246/da07d04f-7e6f-4db3-8e21-1cfc8bff1549">
+
+Avec la première commande on peut voir que le RR pour www.l1-8.ephec-ti.be est bien signé grace au RRSIG. Et avec la seconde on récupère la clé public de notre zone zone (Record DNSKEY).
+
 
