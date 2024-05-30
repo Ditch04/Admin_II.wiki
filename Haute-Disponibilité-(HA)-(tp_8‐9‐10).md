@@ -160,6 +160,11 @@ Nous avons intégré RabbitMQ comme message broker dans notre application Woodyt
 
 RabbitMQ est comme un intermédiaire permettant aux microservices d'échanger des messages de manière découplée.
 
+Configuration du `docker-compose.yml` 
+
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/2d528d08-5fb4-4bca-a161-8c1b0ec883b4)
+
+
 Configuration de la connexion à RabbitMQ :
 
 Dans le fichier `main.py`, Utilisation de la bibliothèque pika :
@@ -198,3 +203,12 @@ En utilisant RabbitMQ comme message broker, nous avons obtenu plusieurs avantage
 
 **Scalabilité** : Les microservices peuvent être mis à l'échelle indépendamment en fonction de la charge de travail. Plusieurs instances d'un microservice peuvent consommer les messages de la même file d'attente RabbitMQ pour répartir la charge de traitement.
 
+# Utilisation d'une API gateway
+Configuration du docker-compose.yml
+
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/8e1e7066-b647-4fc8-9c52-a0ffc44f01a3)
+
+Avantage de l'API gateway
+* **Point d'entrée unique** :  L'API Gateway fournit un point d'entrée unique pour toutes les demandes des clients, simplifiant ainsi l'accès aux services back-end.
+* **Agilité et Flexibilité** : En permettant une abstraction des services back-end, l'API Gateway facilite les modifications et les évolutions des services sans impacter directement les clients.
+* **Sécurité Améliorée** : Elle peut gérer l'authentification, l'autorisation, et d'autres aspects de la sécurité, comme la limitation du débit (rate limiting) et la prévention des attaques DDoS.
