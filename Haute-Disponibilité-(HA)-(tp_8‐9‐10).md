@@ -173,4 +173,14 @@ Création d'un canal (channel) pour interagir avec RabbitMQ:
 Avant de pouvoir envoyer ou recevoir des messages, nous devons déclarer une file d'attente dans RabbitMQ :
 * ligne de commande : **`channel.queue_declare(queue='order_queue', durable=True)`**
 
-Nous avons déclaré une file d'attente nommée 'order_queue' qui sera utilisée pour stocker les messages relatifs aux commandes.
+Nous avons déclaré une file d'attente nommée '**order_queue**' qui sera utilisée pour stocker les messages relatifs aux commandes.
+
+Envoi d'un message à RabbitMQ :
+
+Lorsqu'une nouvelle commande est créée, nous envoyons un message contenant les détails de la commande à RabbitMQ :
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/56e5214e-f3c0-41d9-ad6e-e2f861451e77)
+
+
+Dans la fonction process_order(), après avoir validé et enregistré la commande, nous envoyons un message à RabbitMQ en utilisant channel.basic_publish().
+
+Le message est envoyé à la file d'attente **order_queue **(spécifiée par routing_key) sous forme de chaîne JSON contenant l'ID de la commande et son statut.
