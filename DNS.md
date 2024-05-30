@@ -41,8 +41,9 @@ Commande : dig www.l1-8.ephec-ti.be
 
 Pour implémenter DNSSEC il faut ajouter les ligne suivante dans le fichier zone:
 
-  inline-signing yes; #indique que les signatures seront stockées dans un fichier séparé du fichier de zone original
-  dnssec-policy default; #indique que Bind va utiliser la politique par défaut pour le DNSSEC(ex : algorithme cryptographique, type de clés, durée de vie de la clé, …)
+  `inline-signing yes;` : indique que les signatures seront stockées dans un fichier séparé du fichier de zone original
+
+  `dnssec-policy default;` : indique que Bind va utiliser la politique par défaut pour le DNSSEC(ex : algorithme cryptographique, type de clés, durée de vie de la clé, …)
 
 <img width="731" alt="ds recorde" src="https://github.com/Ditch04/Admin_II/assets/92804246/e1caed35-7a66-417b-ae5b-e0cdcdc9fd91">
 
