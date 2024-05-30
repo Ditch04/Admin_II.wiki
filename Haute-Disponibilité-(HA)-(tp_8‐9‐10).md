@@ -149,6 +149,10 @@ Le serveur de base de données **esclave** est une réplique du maître. Il copi
 
 - Sauvegarde et restauration : Les serveurs esclaves peuvent être utilisés pour effectuer des sauvegardes sans impacter les opérations sur le serveur maître. De plus, en cas de défaillance du maître, un esclave peut être rapidement rétabli en tant que maître.
 
+### Inconvénient 
+- Point de défaillance unique : Si le serveur maître tombe en panne, les écritures ne peuvent plus être effectuées jusqu'à ce qu'un nouveau maître soit désigné.
+- Consistance retardée : Les données peuvent ne pas être immédiatement synchronisées entre le maître et les esclaves, ce qui peut entraîner une lecture de données obsolètes.
+
 # Découpage en microservices
 
 # Utilisation d'un message broker (RabbitMQ)
