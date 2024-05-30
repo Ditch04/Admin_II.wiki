@@ -164,7 +164,7 @@ Configuration du docker-compose.yml
 
 <img width="937" alt="route api" src="https://github.com/Ditch04/Admin_II/assets/92804246/3c0f6cf7-d7c1-49eb-abaf-8d67c522745c">
 
-Il faut ajouter les trois nouvelle api des trois micros service dans le fichier configuration du reverse-proxy.
+Il faut ajouter les trois nouvelle api des trois micros service dans le fichier configuration `default.conf` du reverse-proxy.
 
 # Utilisation d'un message broker (RabbitMQ)
 Nous avons intégré RabbitMQ comme message broker dans notre application Woodytoys pour permettre une communication asynchrone entre nos microservices.
