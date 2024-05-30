@@ -216,6 +216,8 @@ En utilisant RabbitMQ comme message broker, nous avons obtenu plusieurs avantage
 
 # Utilisation d'une API gateway
 
+<img width="905" alt="api" src="https://github.com/Ditch04/Admin_II/assets/92804246/bf922bbb-f63e-4cbe-8773-c887f3d45d5d">
+
 
 Avantage de l'API gateway
 * **Point d'entrée unique** :  L'API Gateway fournit un point d'entrée unique pour toutes les demandes des clients, simplifiant ainsi l'accès aux services back-end.
