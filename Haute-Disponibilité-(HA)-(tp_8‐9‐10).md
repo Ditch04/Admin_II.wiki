@@ -204,7 +204,7 @@ En utilisant RabbitMQ comme message broker, nous avons obtenu plusieurs avantage
 **Scalabilité** : Les microservices peuvent être mis à l'échelle indépendamment en fonction de la charge de travail. Plusieurs instances d'un microservice peuvent consommer les messages de la même file d'attente RabbitMQ pour répartir la charge de traitement.
 
 # Utilisation d'une API gateway
-Nous avons séparer le service woody_api en trois micros-services : api_order, api_misc et api_products
+Nous avons séparer le service woody_api en trois micros-services : `api_order`, `api_misc` et `api_products`
 Configuration du docker-compose.yml
 
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/8e1e7066-b647-4fc8-9c52-a0ffc44f01a3)
