@@ -153,9 +153,11 @@ Le serveur de base de données **esclave** est une réplique du maître. Il copi
 - Point de défaillance unique : Si le serveur maître tombe en panne, les écritures ne peuvent plus être effectuées jusqu'à ce qu'un nouveau maître soit désigné.
 - Consistance retardée : Les données peuvent ne pas être immédiatement synchronisées entre le maître et les esclaves, ce qui peut entraîner une lecture de données obsolètes.
 
-# Découpage en microservices
 
-Nous avons séparer le service woody_api en trois micros-services : `api_order`, `api_misc` et `api_products`
+# TP 10 : High Scalability On Woodytoys
+## Découpage en microservices
+
+Nous avons séparé le service woody_api en trois micros-services : `api_order`, `api_misc` et `api_products`.
 
 Configuration du docker-compose.yml
 
@@ -164,12 +166,12 @@ Configuration du docker-compose.yml
 
 <img width="937" alt="route api" src="https://github.com/Ditch04/Admin_II/assets/92804246/3c0f6cf7-d7c1-49eb-abaf-8d67c522745c">
 
-Il faut ajouter les trois nouvelle api des trois micros service dans le fichier configuration `default.conf` du reverse-proxy.
+Il faut ajouter les trois nouvelles api des trois microservices dans le fichier de configuration `default.conf` du reverse-proxy.
 
 # Utilisation d'un message broker (RabbitMQ)
 Nous avons intégré RabbitMQ comme message broker dans notre application Woodytoys pour permettre une communication asynchrone entre nos microservices.
 
-RabbitMQ est comme un intermédiaire permettant aux microservices d'échanger des messages de manière découplée.
+RabbitMQ est un service intermédiaire permettant aux microservices d'échanger des messages de manière découplée.
 
 Configuration du `docker-compose.yml` 
 
