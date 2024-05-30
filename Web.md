@@ -1,4 +1,5 @@
-Vidéo Web: [vidéo](https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/EYVa53fiTwJJlY_Kolc0p_0Btzl_fwBk_rNIaYen6zoPXw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=sjMoJc)
+# Vidéo screencast config et sécu web
+Vidéo Web: [Lien Vidéo](https://ephec-my.sharepoint.com/:v:/r/personal/he202170_students_ephec_be/Documents/3T/2Tbis/Admin/Vid%C3%A9os%20examen/Web.mov?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ge5jeD)
 
 # Configuration Nginx
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/2c10231f-2bef-4748-8ba0-af6387494b04)
