@@ -40,7 +40,7 @@ Les en-têtes Received montrent clairement que les communications entre les serv
 # SPF est configuré pour le sous-domaine
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/70575779-b42c-4d91-b49b-2a1c554be2db)
 
-# Les emails possèdent une signature DKIM validable
+# Les emails possèdent une signature DKIM validable par n'importe quel client
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/28066687-8ffd-49a2-9183-5cafe6f15b76)
 
 # Politique DMARC définie pour le sous-domaine
@@ -54,6 +54,8 @@ Les en-têtes Received montrent clairement que les communications entre les serv
 # Prouver que Spam Assassin a bien été activé et analyse correctement les mails entrants
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/77b2637c-33d2-472d-9f34-2b8c8068fbf2)
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/239f4dc4-4b34-4131-910d-14f3eecc524a)
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/50cd5ac8-1240-4596-a73c-a5bf7acc04e9)
+
 
 
 https://github.com/Ditch04/Admin_II/assets/156319237/d37aa004-fca5-4fac-aac9-aea2dc22dc89
