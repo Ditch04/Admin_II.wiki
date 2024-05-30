@@ -177,6 +177,9 @@ Nous avons déclaré une file d'attente nommée '**order_queue**' qui sera utili
 
 Envoi d'un message à RabbitMQ :
 
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/ae9cbf17-08f0-421b-8021-65ab71cc3c5d)
+
+
 Lorsqu'une nouvelle commande est créée, nous envoyons un message contenant les détails de la commande à RabbitMQ :
 Dans la fonction `process_order()`, après avoir validé et enregistré la commande, nous envoyons un message à RabbitMQ en utilisant `channel.basic_publish()`.
 
