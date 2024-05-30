@@ -155,6 +155,12 @@ Le serveur de base de données **esclave** est une réplique du maître. Il copi
 
 # Découpage en microservices
 
+Nous avons séparer le service woody_api en trois micros-services : `api_order`, `api_misc` et `api_products`
+
+Configuration du docker-compose.yml
+
+![image](https://github.com/Ditch04/Admin_II/assets/156319237/8e1e7066-b647-4fc8-9c52-a0ffc44f01a3)
+
 # Utilisation d'un message broker (RabbitMQ)
 Nous avons intégré RabbitMQ comme message broker dans notre application Woodytoys pour permettre une communication asynchrone entre nos microservices.
 
