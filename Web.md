@@ -57,3 +57,5 @@ Ce fichier permet de créer les tables dans la base de données.
 
 # my-resolve.conf
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/630e92fe-0d68-44ca-a975-47139dc92e21)
+
+Ce fichier permet d'autoriser la résolution de noms dans la configuration.
