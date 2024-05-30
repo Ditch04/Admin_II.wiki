@@ -1,3 +1,5 @@
+Vidéo Web: [vidéo](https://ephec-my.sharepoint.com/:v:/g/personal/he202114_students_ephec_be/EYVa53fiTwJJlY_Kolc0p_0Btzl_fwBk_rNIaYen6zoPXw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=sjMoJc)
+
 # Configuration Nginx
 ![image](https://github.com/Ditch04/Admin_II/assets/156319237/2c10231f-2bef-4748-8ba0-af6387494b04)
 
